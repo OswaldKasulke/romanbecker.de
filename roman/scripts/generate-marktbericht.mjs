@@ -278,7 +278,7 @@ const html = `<!DOCTYPE html>
           </button>
           <div class="nav__search-dropdown" id="navSearchDropdown"></div>
         </div>
-        <a href="tel:+491775156969" class="site-header__cta">+49 177 515 69 69</a>
+        <a href="tel:+4915560509036" class="site-header__cta">+49 155 6050 9036</a>
       </div>
     </div>
   </header>
@@ -362,7 +362,7 @@ ${tableRows}
         <p>Ich berate Sie persönlich, unverbindlich und diskret. Als IHK-zertifizierter Immobilienmakler in Köln stehe ich für marktgerechte Bewertung und professionelle Vermarktung.</p>
         <div class="cta-buttons">
           <a href="https://romanbecker.de/immobilienbewertung.html" class="btn btn--primary">Kostenlose Immobilienbewertung</a>
-          <a href="tel:+491775156969" class="btn btn--white-outline">+49 177 515 69 69</a>
+          <a href="tel:+4915560509036" class="btn btn--white-outline">+49 155 6050 9036</a>
         </div>
       </div>
     </div>
@@ -411,7 +411,7 @@ ${tableRows}
   </footer>
 
   <!-- MOBILE CALL BUTTON -->
-  <a href="tel:+491775156969" class="mobile-cta" aria-label="Jetzt anrufen">
+  <a href="tel:+4915560509036" class="mobile-cta" aria-label="Jetzt anrufen">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.15 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.28-1.35a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
     </svg>
