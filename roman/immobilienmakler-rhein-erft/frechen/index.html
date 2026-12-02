@@ -216,6 +216,71 @@
     </div>
   </section>
 
+<!-- IM-VERKAUF-START -->
+<style>
+.case__intro { max-width: 46rem; margin-bottom: var(--space-4,1rem); }
+.case__gallery { display:grid; grid-template-columns: 2fr 1fr 1fr; gap:.5rem; margin: 0 0 var(--space-4,1rem); height: 260px; }
+.case__gallery figure { margin:0; position:relative; overflow:hidden; border-radius:8px; background: var(--gray-100,#f3f4f6); }
+.case__gallery img { width:100%; height:100%; object-fit:cover; display:block; }
+@media (max-width: 700px){ .case__gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 190px 120px; height:auto; } .case__gallery figure:first-child { grid-column: 1 / span 2; } }
+.case__gallery figcaption { position:absolute; left:.35rem; bottom:.35rem; background:rgba(0,0,0,.6); color:#fff; font-size:.65rem; padding:.1rem .4rem; border-radius:3px; }
+@media (max-width: 600px){ .case__gallery figcaption { display:none; } }
+.case__stats { display:flex; flex-wrap:wrap; gap:.4rem 1.5rem; margin:0 0 var(--space-6,1.5rem); padding:0; list-style:none; font-size:.875rem; color: var(--gray-600,#4b5563); }
+.case__stats strong { color: var(--gold,#b8975a); font-size:1.125rem; margin-right:.3rem; }
+.case__cols { display:grid; grid-template-columns:1fr; gap: var(--space-6,1.5rem); }
+@media (min-width: 900px){ .case__cols { grid-template-columns: 3fr 2fr; } }
+.case h3 { font-size:1rem; margin:0 0 .5rem; }
+.case ul.case__list { list-style:none; padding:0; margin:0 0 var(--space-4,1rem); }
+.case ul.case__list li { position:relative; padding-left:1.1rem; margin-bottom:.3rem; line-height:1.45; font-size:.9rem; color: var(--gray-700,#374151); }
+.case ul.case__list li::before { content:""; position:absolute; left:0; top:.55em; width:.4rem; height:.4rem; border-radius:50%; background: var(--gold,#b8975a); }
+.case__timeline { list-style:none; margin:0; padding:0 0 0 1rem; border-left:2px solid var(--gold,#b8975a); font-size:.875rem; }
+.case__timeline li { position:relative; padding:0 0 .35rem .6rem; line-height:1.35; }
+.case__timeline li::before { content:""; position:absolute; left:calc(-1rem - 5px); top:.3em; width:8px; height:8px; border-radius:50%; background:#fff; border:2px solid var(--gold,#b8975a); }
+.case__timeline li.is-key::before { background: var(--gold,#b8975a); }
+.case__timeline time { font-weight:700; color: var(--gray-500,#6b7280); margin-right:.35rem; }
+.case__timeline span { color: var(--gray-800,#1f2937); }
+.case__result { margin-top: var(--space-4,1rem); padding: .9rem 1.1rem; border-radius:8px; background: var(--gold-light,#fdf8ee); border-left:3px solid var(--gold,#b8975a); font-size:.9rem; }
+.case__result p { margin:0 0 .4rem; line-height:1.5; }
+.case__result p:last-child { margin:0; }
+</style>
+<section class="section case" id="im-verkauf">
+  <div class="container">
+    <span class="section-label">Aktuell im Verkauf</span>
+    <h2>Im Verkauf in Frechen: 2-Zimmer-Wohnung mit Garten</h2>
+
+    <div class="case__gallery">
+      <figure><img src="im-verkauf-frechen-1.webp" width="1280" height="855" alt="Mehrfamilienhaus an der Othmarstraße in Frechen" loading="lazy"><figcaption>Hausansicht</figcaption></figure>
+      <figure><img src="im-verkauf-frechen-2.webp" width="1280" height="852" alt="Wohnzimmer, virtuell möbliert" loading="lazy"><figcaption>Wohnzimmer (virtuell möbliert)</figcaption></figure>
+      <figure><img src="im-verkauf-frechen-3.webp" width="1280" height="854" alt="Garten mit Rasen, Palmen und überdachter Pergola" loading="lazy"><figcaption>Garten</figcaption></figure>
+    </div>
+
+    <ul class="case__stats">
+      <li><strong>68 m²</strong>Wohnfläche</li>
+      <li><strong>2</strong>Zimmer</li>
+      <li><strong>ca. 120 m²</strong>Garten zur alleinigen Nutzung</li>
+      <li><strong>2,75 m</strong>Deckenhöhe</li>
+      <li><strong>4</strong>Parteien im Haus</li>
+      <li><strong>E</strong>Energieeffizienzklasse</li>
+      <li><strong>Keller</strong>mit Kellerraum</li>
+      <li><strong>sofort</strong>bezugsfrei</li>
+    </ul>
+
+    <h3>Ausstattung</h3>
+    <ul class="case__list">
+      <li>Einbauküche mit Elektrogeräten und Frühstückstresen, Blick ins Grüne</li>
+      <li>Bodenbelag in Steinoptik und indirekte Deckenbeleuchtung</li>
+      <li>Glastür zwischen Wohnbereich und Zimmer</li>
+      <li>Bad vor wenigen Jahren saniert: Dusche mit Fenster, wandhängendes WC, Handtuchheizkörper</li>
+      <li>Fenster überwiegend von 2014, doppelt isolierverglast</li>
+      <li>Garten mit Rasen, mediterraner Bepflanzung, gepflasterter Terrasse und überdachter Pergola</li>
+      <li>Gemeinschaftliche Waschküche mit direktem Zugang nach draußen</li>
+      <li>Haus um 1930 gebaut, Ende der 1980er-Jahre kernsaniert</li>
+      <li>Neue Gaszentralheizung geplant, den Anteil der Wohnung trägt der jetzige Eigentümer</li>
+    </ul>
+  </div>
+</section>
+<!-- IM-VERKAUF-END -->
+
 <!-- VERKAUFT-START -->
   <section class="section">
     <div class="container">
