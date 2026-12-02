@@ -1,4 +1,6 @@
-# Dummy-Seite: nicht in Suchmaschinen (auch PDFs/Bilder)
+# Seit 02.12.2026 eigene Domain: foerderverein-der-ggs.de (Repo OswaldKasulke/foerderverein-der-ggs.de)
 <IfModule mod_headers.c>
   Header set X-Robots-Tag "noindex, nofollow"
 </IfModule>
+RewriteEngine On
+RewriteRule ^(.*)$ https://foerderverein-der-ggs.de/$1 [R=301,L]
