@@ -251,17 +251,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Sürth – Rheindorf, historisch, gehoben</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Sürth liegt direkt am Rhein südlich von Rodenkirchen und ist eines der besterhaltenen Rheindörfer im Kölner Süden. Die Sürther Hauptstraße mit ihren Fachwerkhäusern und die romanische Pfarrkirche St. Remigius aus dem 12. Jahrhundert bilden den historischen Kern. Rund 10.955 Einwohner leben auf 3,42 km² — eine im Bezirksvergleich moderate Dichte, die den dörflichen Charakter erhält und verhindert, dass Sürth zur Schlafvorstadt wird.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Sürther Aue direkt am Rhein ist ein Naturschutzgebiet mit Auenwald und seltenen Vogelarten — in Köln einzigartig in dieser Nähe zur Wohnbebauung. Die Brüder-Grimm-Schule liegt im Ort, Kitas der Kath. Kita St. Remigius und der Ev. Kita sind vorhanden. Die Stadtbahnlinie 16 (Haltestelle Sürth) bringt Pendler in rund 20 Minuten in die Innenstadt; Bus 131 ergänzt das Angebot. Für den Wocheneinkauf fährt man zur Sürther Hauptstraße oder nach Rodenkirchen.</p>
-          <p class="text-muted leading-relaxed mb-6">ETW in Sürth kosten im Schnitt ca. 4.740 €/m², Häuser in Rheinlage deutlich mehr — damit liegt Sürth klar zwischen Rodenkirchen und Godorf. Der Preis spiegelt den Mehrwert: Dorfcharakter, Rhein-Zugang, S-Bahn und gute Schulen in einem. Wer Godorf als Vergleich nimmt, zahlt in Sürth rund 45 % mehr — bekommt dafür historische Substanz, Naturschutzgebiet direkt nebenan und kein Industriepanorama.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.875&amp;mlon=7.0#map=13/50.875/7.0" target="_blank" rel="noopener noreferrer"><img src="/img/karten/445f41bf5517e8b9.webp" width="960" height="540" alt="Karte von Köln-Sürth" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50999 · Bezirk 2 (Rodenkirchen), Stadtteil 210</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Sürth liegt direkt am Rhein südlich von Rodenkirchen und ist eines der besterhaltenen Rheindörfer im Kölner Süden. Die Sürther Hauptstraße mit ihren Fachwerkhäusern und die romanische Pfarrkirche St. Remigius aus dem 12. Jahrhundert bilden den historischen Kern. Rund 10.955 Einwohner leben auf 3,42 km² — eine im Bezirksvergleich moderate Dichte, die den dörflichen Charakter erhält und verhindert, dass Sürth zur Schlafvorstadt wird.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Sürther Aue direkt am Rhein ist ein Naturschutzgebiet mit Auenwald und seltenen Vogelarten — in Köln einzigartig in dieser Nähe zur Wohnbebauung. Die Brüder-Grimm-Schule liegt im Ort, Kitas der Kath. Kita St. Remigius und der Ev. Kita sind vorhanden. Die Stadtbahnlinie 16 (Haltestelle Sürth) bringt Pendler in rund 20 Minuten in die Innenstadt; Bus 131 ergänzt das Angebot. Für den Wocheneinkauf fährt man zur Sürther Hauptstraße oder nach Rodenkirchen.</p>
+          <p class="text-muted leading-relaxed mb-6">ETW in Sürth kosten im Schnitt ca. 4.740 €/m², Häuser in Rheinlage deutlich mehr — damit liegt Sürth klar zwischen Rodenkirchen und Godorf. Der Preis spiegelt den Mehrwert: Dorfcharakter, Rhein-Zugang, S-Bahn und gute Schulen in einem. Wer Godorf als Vergleich nimmt, zahlt in Sürth rund 45 % mehr — bekommt dafür historische Substanz, Naturschutzgebiet direkt nebenan und kein Industriepanorama.</p>
         </div>
       </div>
       <div class="market-grid">

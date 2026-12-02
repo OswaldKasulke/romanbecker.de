@@ -337,8 +337,23 @@
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Sülz – urban, grün, familienfreundlich</h2>
 
-      <div class="grid-2" style="margin-bottom: var(--space-12);">
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow" style="margin-bottom: var(--space-12);">
+        <div class="profile-flow__map">
+          <!-- Karte -->
+          <div class="map-container">
+            <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.918&amp;mlon=6.923#map=14/50.918/6.923" target="_blank" rel="noopener noreferrer"><img src="/img/karten/2ba65aef91b94148.webp" width="960" height="540" alt="Karte von Köln-Sülz" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
+          </div>
+          <p style="font-size: 0.75rem; color: var(--gray-400); margin-top: var(--space-2); text-align: center;">
+            PLZ: 50937, 50935, 50939 · Bezirk Lindenthal
+          </p>
+        </div>
+        <div class="profile-flow__text">
           <p class="text-muted leading-relaxed mb-6">
             Sülz ist der fünftgrößte Kölner Stadtteil mit rund 36.700 Einwohnern und liegt im Stadtbezirk Lindenthal. Die Mischung macht das Viertel besonders: Studierende der nahen Universität zu Köln, junge Familien und etablierte Berufstätige leben hier Tür an Tür. Mit einer Arbeitslosenquote von 4,3 % (Kölner Schnitt: 8,8 %) gehört Sülz zu den wirtschaftlich stärksten Vierteln der Stadt.
           </p>
@@ -347,15 +362,6 @@
           </p>
           <p class="text-muted leading-relaxed">
             Sülz gehört neben <a href="nippes.html" style="color:inherit;">Nippes</a> zu den kinderreichsten Stadtteilen Deutschlands. Drei Gymnasien, 18 Kitas mit knapp 1.000 Plätzen und die direkte Anbindung an die Uniklinik Köln machen den Stadtteil für Familien besonders attraktiv. Was Sülz nicht ist: ein ruhiges Vorstadtviertel. Parkplätze sind knapp bis nicht vorhanden, die Nachfrage nach Wohnraum übersteigt das Angebot seit Jahren und treibt die Preise. Wer vom Beethovenpark und der Berrenrather Straße schwärmt, muss wissen: Sülz ist beliebt — und das hat einen Preis.
-          </p>
-        </div>
-        <div>
-          <!-- Karte -->
-          <div class="map-container">
-            <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.918&amp;mlon=6.923#map=14/50.918/6.923" target="_blank" rel="noopener noreferrer"><img src="/img/karten/2ba65aef91b94148.webp" width="960" height="540" alt="Karte von Köln-Sülz" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
-          </div>
-          <p style="font-size: 0.75rem; color: var(--gray-400); margin-top: var(--space-2); text-align: center;">
-            PLZ: 50937, 50935, 50939 · Bezirk Lindenthal
           </p>
         </div>
       </div>

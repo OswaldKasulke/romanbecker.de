@@ -223,17 +223,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Altstadt-Nord – historisch, zentral, pulsierend</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Die Altstadt-Nord umfasst auf 2,46 km² Kölns historischen Kern: den Kölner Dom (UNESCO-Welterbe), den Hauptbahnhof als ICE-Knotenpunkt, die Hohe Straße und Schildergasse als zwei der meistfrequentierten Einkaufsstraßen Deutschlands sowie Museum Ludwig und Philharmonie auf der Domplatte. Rund 18.300 Einwohner leben hier dauerhaft — tagsüber vervielfacht sich die Präsenz durch Touristen und Pendler. Nördlich des Doms erstreckt sich das Eigelsteinviertel mit der Eigelstein-Torburg und einem dichten Angebot an multikulturellen Läden und Restaurants.</p>
-          <p class="text-muted leading-relaxed mb-6">Die ÖPNV-Erschließung ist maximal: ICE, alle Fernzüge, S-Bahn und U-Bahn am Hauptbahnhof, Straßenbahn 1/7/9 am Heumarkt, U-Bahn Dom/Hbf (Linien 5, 16, 18). Schulen in unmittelbarer Nähe sind die Kölner Domsingschule (Lindenthal), das Dreikönigsgymnasium (Escher Straße, Bilderstöckchen) und die Erzbischöfliche Ursulinenschule. Kitas am Römerturm und am Neusser Platz decken den Vorschulbereich ab. Mit dem Klingelpützpark gibt es eine größere Grünanlage direkt in bzw. unmittelbar an der Altstadt-Nord; etwas weiter liegt der Botanische Garten. Supermärkte und Gastronomie sind fußläufig durch die Fußgängerzone gegeben.</p>
-          <p class="text-muted leading-relaxed mb-6">Immobilien in der Altstadt-Nord sind extrem rar: Der Bestand ist überwiegend historisch, Neubauprojekte kaum möglich. Gründerzeit-Altbauwohnungen in ruhigen Seitenstraßen zwischen Eigelstein und Friesenviertel erzielen im Mittel 5.547 €/m² (Baujahre vor 1941), Penthouse-Apartments mit Domblick deutlich mehr. Die Vermarktungsdauer ist kurz, der Käuferkreis spezialisiert. Echter Familien-Alltag ist hier anspruchsvoll: kein Garten, kaum Grün, hoher Lärmpegel, stark touristisches Umfeld. Wer die Lage als Kapitalanlage oder als repräsentativen Hauptwohnsitz sieht, findet wenige Vergleichbares in Köln — wer ruhiges Wohnen sucht, ist im benachbarten Eigelsteinviertel oder der Neustadt-Nord besser aufgehoben.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.94&amp;mlon=6.958#map=13/50.94/6.958" target="_blank" rel="noopener noreferrer"><img src="/img/karten/c2e144d79e1a5838.webp" width="960" height="540" alt="Karte von Köln-Altstadt-Nord" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50667, 50668, 50670, 50672 · Bezirk 1 (Innenstadt), Stadtteil 103</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Die Altstadt-Nord umfasst auf 2,46 km² Kölns historischen Kern: den Kölner Dom (UNESCO-Welterbe), den Hauptbahnhof als ICE-Knotenpunkt, die Hohe Straße und Schildergasse als zwei der meistfrequentierten Einkaufsstraßen Deutschlands sowie Museum Ludwig und Philharmonie auf der Domplatte. Rund 18.300 Einwohner leben hier dauerhaft — tagsüber vervielfacht sich die Präsenz durch Touristen und Pendler. Nördlich des Doms erstreckt sich das Eigelsteinviertel mit der Eigelstein-Torburg und einem dichten Angebot an multikulturellen Läden und Restaurants.</p>
+          <p class="text-muted leading-relaxed mb-6">Die ÖPNV-Erschließung ist maximal: ICE, alle Fernzüge, S-Bahn und U-Bahn am Hauptbahnhof, Straßenbahn 1/7/9 am Heumarkt, U-Bahn Dom/Hbf (Linien 5, 16, 18). Schulen in unmittelbarer Nähe sind die Kölner Domsingschule (Lindenthal), das Dreikönigsgymnasium (Escher Straße, Bilderstöckchen) und die Erzbischöfliche Ursulinenschule. Kitas am Römerturm und am Neusser Platz decken den Vorschulbereich ab. Mit dem Klingelpützpark gibt es eine größere Grünanlage direkt in bzw. unmittelbar an der Altstadt-Nord; etwas weiter liegt der Botanische Garten. Supermärkte und Gastronomie sind fußläufig durch die Fußgängerzone gegeben.</p>
+          <p class="text-muted leading-relaxed mb-6">Immobilien in der Altstadt-Nord sind extrem rar: Der Bestand ist überwiegend historisch, Neubauprojekte kaum möglich. Gründerzeit-Altbauwohnungen in ruhigen Seitenstraßen zwischen Eigelstein und Friesenviertel erzielen im Mittel 5.547 €/m² (Baujahre vor 1941), Penthouse-Apartments mit Domblick deutlich mehr. Die Vermarktungsdauer ist kurz, der Käuferkreis spezialisiert. Echter Familien-Alltag ist hier anspruchsvoll: kein Garten, kaum Grün, hoher Lärmpegel, stark touristisches Umfeld. Wer die Lage als Kapitalanlage oder als repräsentativen Hauptwohnsitz sieht, findet wenige Vergleichbares in Köln — wer ruhiges Wohnen sucht, ist im benachbarten Eigelsteinviertel oder der Neustadt-Nord besser aufgehoben.</p>
         </div>
       </div>
       <div class="market-grid">

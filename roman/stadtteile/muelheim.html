@@ -237,17 +237,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Mülheim – Wiener Platz, Keupstraße, Zukunft</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Mülheim ist mit 43.249 Einwohnern der bevölkerungsreichste Stadtteil im Bezirk und einer der dynamischsten Immobilienmärkte Kölns. Der Wiener Platz ist der zentrale KVB-Knotenpunkt rechtsrheinisch — hier treffen die Stadtbahnlinien 4, 13 und 18 aufeinander. Die Galerie Wiener Platz mit 24 Shops und der Wochenmarkt (Di/Do/Sa) bilden das kommerzielle Zentrum.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Keupstraße — liebevoll „Klein-Istanbul" genannt — ist Kölns kulinarische Schatzkammer: Vom Kilim (seit den 1980ern) über das Hanedan (Dry-Aging-Spezialitäten) bis zu dutzenden Bäckereien und Juwelieren reihen sich Geschäfte aneinander. Das Schauspiel Köln bespielt seit 2013 das DEPOT im Carlswerk mit zwei Sälen (600 + 250 Plätze) — ein kultureller Leuchtturm. Der Carlsgarten als urbaner Garten und die wachsende Galerieszene zeigen Mülheims kreative Seite.</p>
-          <p class="text-muted leading-relaxed">Der Mülheimer Hafen ist das große Entwicklungsprojekt — ähnlich dem Deutzer Hafen werden hier neue Wohn- und Arbeitsflächen entstehen. Gründerzeit-Altbauten, sanierte Fabriketagen und Neubauprojekte liegen im Mittel bei 3.747 €/m², Wohnungen ab Baujahr 1991 bei 4.673 €/m².</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.955&amp;mlon=7.0#map=13/50.955/7.0" target="_blank" rel="noopener noreferrer"><img src="/img/karten/8a17c967ad985c80.webp" width="960" height="540" alt="Karte von Köln-Mülheim" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51063, 51065 · Bezirk 9 (Mülheim), Stadtteil 901</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Mülheim ist mit 43.249 Einwohnern der bevölkerungsreichste Stadtteil im Bezirk und einer der dynamischsten Immobilienmärkte Kölns. Der Wiener Platz ist der zentrale KVB-Knotenpunkt rechtsrheinisch — hier treffen die Stadtbahnlinien 4, 13 und 18 aufeinander. Die Galerie Wiener Platz mit 24 Shops und der Wochenmarkt (Di/Do/Sa) bilden das kommerzielle Zentrum.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Keupstraße — liebevoll „Klein-Istanbul" genannt — ist Kölns kulinarische Schatzkammer: Vom Kilim (seit den 1980ern) über das Hanedan (Dry-Aging-Spezialitäten) bis zu dutzenden Bäckereien und Juwelieren reihen sich Geschäfte aneinander. Das Schauspiel Köln bespielt seit 2013 das DEPOT im Carlswerk mit zwei Sälen (600 + 250 Plätze) — ein kultureller Leuchtturm. Der Carlsgarten als urbaner Garten und die wachsende Galerieszene zeigen Mülheims kreative Seite.</p>
+          <p class="text-muted leading-relaxed">Der Mülheimer Hafen ist das große Entwicklungsprojekt — ähnlich dem Deutzer Hafen werden hier neue Wohn- und Arbeitsflächen entstehen. Gründerzeit-Altbauten, sanierte Fabriketagen und Neubauprojekte liegen im Mittel bei 3.747 €/m², Wohnungen ab Baujahr 1991 bei 4.673 €/m².</p>
         </div>
       </div>
       <div class="market-grid">

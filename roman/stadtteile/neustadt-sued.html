@@ -223,6 +223,12 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Neustadt-Süd – Südstadt, Volksgarten, Gründerzeit</h2>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
       <div class="profile-flow mb-12">
         <div class="profile-flow__map">
           <div class="map-container">

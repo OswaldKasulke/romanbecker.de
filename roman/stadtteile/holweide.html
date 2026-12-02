@@ -244,17 +244,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Holweide – zentral, Krankenhaus, gewachsen</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Holweide (PLZ 51067) liegt zentral im Bezirk Mülheim und bietet eine ausgewogene Mischung aus Einfamilienhäusern, Doppelhaushälften und Mehrfamilienhäusern. Die Bergisch Gladbacher Straße ist die Hauptachse mit zwei REWE-Märkten, zwei Aldi-Filialen und mehreren Bäckereien — eine der dichtest versorgten Einkaufsstraßen rechtsrheinisch. Das Krankenhaus Holweide (Kliniken der Stadt Köln, ca. 600 Betten, Lehrkrankenhaus der Uni Köln) ist der wichtigste Arbeitgeber.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinien 3, 13 und 18 halten an der Haltestelle Holweide Vischeringstraße — drei Linien an einem Halt ist für eine dezentrale Lage außergewöhnlich. Die Gesamtschule Holweide (rund 1.900 Schüler, Reformpädagogik) und die Berthold-Otto-Schule sowie die KGS Friedlandstraße decken alle Schulformen ab; mehrere Kitas ergänzen das Angebot.</p>
-          <p class="text-muted leading-relaxed mb-6">Eigentumswohnungen um 3.301 Euro/m² liegen leicht über dem Bezirksdurchschnitt und spiegeln die überdurchschnittliche Infrastrukturausstattung wider. Holweide ist kein Aufwertungsgebiet — es ist ein etablierter, nachgefragter Familienmarkt, der auch in schwächeren Marktphasen stabil bleibt.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.96&amp;mlon=7.035#map=13/50.96/7.035" target="_blank" rel="noopener noreferrer"><img src="/img/karten/dbce17da1e2727ea.webp" width="960" height="540" alt="Karte von Köln-Holweide" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51067 · Bezirk 9 (Mülheim), Stadtteil 904</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Holweide (PLZ 51067) liegt zentral im Bezirk Mülheim und bietet eine ausgewogene Mischung aus Einfamilienhäusern, Doppelhaushälften und Mehrfamilienhäusern. Die Bergisch Gladbacher Straße ist die Hauptachse mit zwei REWE-Märkten, zwei Aldi-Filialen und mehreren Bäckereien — eine der dichtest versorgten Einkaufsstraßen rechtsrheinisch. Das Krankenhaus Holweide (Kliniken der Stadt Köln, ca. 600 Betten, Lehrkrankenhaus der Uni Köln) ist der wichtigste Arbeitgeber.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinien 3, 13 und 18 halten an der Haltestelle Holweide Vischeringstraße — drei Linien an einem Halt ist für eine dezentrale Lage außergewöhnlich. Die Gesamtschule Holweide (rund 1.900 Schüler, Reformpädagogik) und die Berthold-Otto-Schule sowie die KGS Friedlandstraße decken alle Schulformen ab; mehrere Kitas ergänzen das Angebot.</p>
+          <p class="text-muted leading-relaxed mb-6">Eigentumswohnungen um 3.301 Euro/m² liegen leicht über dem Bezirksdurchschnitt und spiegeln die überdurchschnittliche Infrastrukturausstattung wider. Holweide ist kein Aufwertungsgebiet — es ist ein etablierter, nachgefragter Familienmarkt, der auch in schwächeren Marktphasen stabil bleibt.</p>
         </div>
       </div>
       <div class="market-grid">

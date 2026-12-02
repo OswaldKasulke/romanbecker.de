@@ -230,17 +230,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Weidenpesch – Rennbahn, aufstrebend, Potenzial</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Weidenpesch liegt im nördlichen Nippes zwischen Nippes-Mitte im Süden, Longerich im Westen und Mauenheim im Osten. Das prägende Wahrzeichen ist die Galopprennbahn Köln-Weidenpesch, eine der traditionsreichsten Pferderennbahnen Deutschlands — die Anlage mit ihren weitläufigen Grünflächen bildet eine natürliche Barriere zum Norden und gibt dem Stadtteil seinen besonderen Ruhepegel. Die Wohnbebauung ist gemischt: Gründerzeit-Altbauten entlang der Neusser Straße, Siedlungen der 1950er-Jahre und vereinzelte Neubauprojekte.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinien 12 und 15 sowie die S-Bahn (über Longerich) verbinden Weidenpesch mit Nippes und der Innenstadt; Fahrtzeit bis Dom ca. 25 Minuten. Die Neusser Straße bietet solide Nahversorgung mit REWE, Aldi und Gastronomie. GGS Weidenpesch und mehrere Kitas decken den Stadtteil gut ab, das Heilig-Geist-Krankenhaus liegt in der Nachbarschaft.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit 3.578 €/m² liegt Weidenpesch unter Nippes-Mitte (ca. 4.590 €/m²), bietet aber ähnliche Infrastruktur und Anbindung. Die Entwicklung ist die stärkste im Bezirk — Indikator für eine Nachholbewegung, die noch Spielraum hat. Wer Nippes-ähnliche Qualität sucht und 10 % günstiger kaufen will, ist hier richtig.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.975&amp;mlon=6.95#map=13/50.975/6.95" target="_blank" rel="noopener noreferrer"><img src="/img/karten/5970f901ea0683ff.webp" width="960" height="540" alt="Karte von Köln-Weidenpesch" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50737 · Bezirk 5 (Nippes), Stadtteil 505</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Weidenpesch liegt im nördlichen Nippes zwischen Nippes-Mitte im Süden, Longerich im Westen und Mauenheim im Osten. Das prägende Wahrzeichen ist die Galopprennbahn Köln-Weidenpesch, eine der traditionsreichsten Pferderennbahnen Deutschlands — die Anlage mit ihren weitläufigen Grünflächen bildet eine natürliche Barriere zum Norden und gibt dem Stadtteil seinen besonderen Ruhepegel. Die Wohnbebauung ist gemischt: Gründerzeit-Altbauten entlang der Neusser Straße, Siedlungen der 1950er-Jahre und vereinzelte Neubauprojekte.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinien 12 und 15 sowie die S-Bahn (über Longerich) verbinden Weidenpesch mit Nippes und der Innenstadt; Fahrtzeit bis Dom ca. 25 Minuten. Die Neusser Straße bietet solide Nahversorgung mit REWE, Aldi und Gastronomie. GGS Weidenpesch und mehrere Kitas decken den Stadtteil gut ab, das Heilig-Geist-Krankenhaus liegt in der Nachbarschaft.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit 3.578 €/m² liegt Weidenpesch unter Nippes-Mitte (ca. 4.590 €/m²), bietet aber ähnliche Infrastruktur und Anbindung. Die Entwicklung ist die stärkste im Bezirk — Indikator für eine Nachholbewegung, die noch Spielraum hat. Wer Nippes-ähnliche Qualität sucht und 10 % günstiger kaufen will, ist hier richtig.</p>
         </div>
       </div>
       <div class="market-grid">

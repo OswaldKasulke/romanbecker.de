@@ -237,17 +237,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Hahnwald – exklusiv, Villen, Privatheit</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Hahnwald ist die exklusivste Villenlage Kölns und eine der am dünnsten besiedelten. Auf 3,00 km² leben nur rund 1.940 Einwohner — das entspricht etwa 645 Einwohnern pro Quadratkilometer und macht Hahnwald zu einem der am dünnsten besiedelten Stadtteile Kölns. Breite, von alten Bäumen gesäumte Straßen ohne Durchgangsverkehr, freistehende Villen auf Grundstücken ab 1.000 m² und ein Höchstmaß an Diskretion prägen den Charakter des Viertels.</p>
-          <p class="text-muted leading-relaxed mb-6">Unmittelbar angrenzend liegt der Forstbotanische Garten — ein 25 Hektar großes Arboretum mit über 1.800 Gehölzarten aus aller Welt, das zu ausgedehnten Spaziergängen einlädt. Der benachbarte Friedenswald und der Decksteiner Weiher erweitern das Naherholungsangebot. Trotz der ruhigen Lage ist die Innenstadt über die A555 und A4 in etwa 15 Minuten erreichbar.</p>
-          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Hahnwald ist außergewöhnlich: Eigentumswohnungen sind selten und erzielen rund 7.952 €/m², Häuser etwa 7.689 €/m². Die Fluktuation ist minimal — viele Objekte werden seit Generationen in Familien gehalten. Wenn Immobilien den Besitzer wechseln, geschieht dies fast ausschließlich über persönliche Empfehlungen und Off-Market-Kanäle. Immobilienportale spielen in Hahnwald praktisch keine Rolle. Was Käufer wissen müssen: Hahnwald ist absolut autoabhängig — der Bus 135 fährt selten und unregelmäßig. Einkaufen, Schule, Arzt: alles per Auto oder Taxi. Wer das akzeptiert, bekommt dafür die privateste Adresse Kölns.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.89&amp;mlon=6.96#map=13/50.89/6.96" target="_blank" rel="noopener noreferrer"><img src="/img/karten/2ae2f73e9b9f9680.webp" width="960" height="540" alt="Karte von Köln-Hahnwald" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50996 · Bezirk 2 (<a href="rodenkirchen.html" style="color:inherit;">Rodenkirchen</a>), Stadtteil 207</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Hahnwald ist die exklusivste Villenlage Kölns und eine der am dünnsten besiedelten. Auf 3,00 km² leben nur rund 1.940 Einwohner — das entspricht etwa 645 Einwohnern pro Quadratkilometer und macht Hahnwald zu einem der am dünnsten besiedelten Stadtteile Kölns. Breite, von alten Bäumen gesäumte Straßen ohne Durchgangsverkehr, freistehende Villen auf Grundstücken ab 1.000 m² und ein Höchstmaß an Diskretion prägen den Charakter des Viertels.</p>
+          <p class="text-muted leading-relaxed mb-6">Unmittelbar angrenzend liegt der Forstbotanische Garten — ein 25 Hektar großes Arboretum mit über 1.800 Gehölzarten aus aller Welt, das zu ausgedehnten Spaziergängen einlädt. Der benachbarte Friedenswald und der Decksteiner Weiher erweitern das Naherholungsangebot. Trotz der ruhigen Lage ist die Innenstadt über die A555 und A4 in etwa 15 Minuten erreichbar.</p>
+          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Hahnwald ist außergewöhnlich: Eigentumswohnungen sind selten und erzielen rund 7.952 €/m², Häuser etwa 7.689 €/m². Die Fluktuation ist minimal — viele Objekte werden seit Generationen in Familien gehalten. Wenn Immobilien den Besitzer wechseln, geschieht dies fast ausschließlich über persönliche Empfehlungen und Off-Market-Kanäle. Immobilienportale spielen in Hahnwald praktisch keine Rolle. Was Käufer wissen müssen: Hahnwald ist absolut autoabhängig — der Bus 135 fährt selten und unregelmäßig. Einkaufen, Schule, Arzt: alles per Auto oder Taxi. Wer das akzeptiert, bekommt dafür die privateste Adresse Kölns.</p>
         </div>
       </div>
       <div class="market-grid">

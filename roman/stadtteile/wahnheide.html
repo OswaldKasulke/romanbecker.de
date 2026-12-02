@@ -237,17 +237,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Wahnheide – Wahner Heide, grün, günstig</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Wahnheide erstreckt sich zwischen dem Naturschutzgebiet Wahner Heide im Osten, Grengel im Norden und Wahn im Süden — ein Stadtteil, der seinen Namen buchstäblich trägt. Die Bebauung aus den 1950er bis 1980er Jahren besteht überwiegend aus Einfamilienhäusern und Reihenhäusern in ruhigen Wohnstraßen; ehemalige Militärflächen am Rand des Stadtteils befinden sich teilweise in Umnutzung. Die Wahner Heide — ein 50 km² großes Natur- und Truppenübungsplatzgelände — liegt direkt vor der Haustür.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit der Heideschule (Neue Heide 25–27) hat Wahnheide eine eigene Gemeinschaftsgrundschule; weiterführende Schulen und vollständige Nahversorgung liegen in Wahn und Porz, erreichbar über die Buslinien 161 und 162. Eine Kita ist im Stadtteil vorhanden. Der S-Bahnhof Porz-Wahn liegt in der Nachbarschaft und ist per Rad oder Fußweg erreichbar — von dort fahren S12 und S13 direkt in die Kölner Innenstadt und zum Flughafen. Der Flughafen Köln/Bonn ist in unter zehn Minuten mit dem Auto erreichbar.</p>
-          <p class="text-muted leading-relaxed mb-6">Kaufpreise für Eigentumswohnungen liegen bei rund 2.898 €/m² — Wahnheide zählt damit zu den günstigsten Kölner Lagen. Der Markt ist kleinteilig und diskret; ältere Einfamilienhäuser mit Garten in Heidenähe sind die begehrteste Objektklasse. Fluglärm ist ein relevanter Faktor, der in der Lärmkartierung der Stadt Köln nachgeprüft werden sollte.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.87&amp;mlon=7.08#map=13/50.87/7.08" target="_blank" rel="noopener noreferrer"><img src="/img/karten/27f427e61ef70684.webp" width="960" height="540" alt="Karte von Köln-Wahnheide" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51147 · Bezirk 7 (Porz), Stadtteil 710</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Wahnheide erstreckt sich zwischen dem Naturschutzgebiet Wahner Heide im Osten, Grengel im Norden und Wahn im Süden — ein Stadtteil, der seinen Namen buchstäblich trägt. Die Bebauung aus den 1950er bis 1980er Jahren besteht überwiegend aus Einfamilienhäusern und Reihenhäusern in ruhigen Wohnstraßen; ehemalige Militärflächen am Rand des Stadtteils befinden sich teilweise in Umnutzung. Die Wahner Heide — ein 50 km² großes Natur- und Truppenübungsplatzgelände — liegt direkt vor der Haustür.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit der Heideschule (Neue Heide 25–27) hat Wahnheide eine eigene Gemeinschaftsgrundschule; weiterführende Schulen und vollständige Nahversorgung liegen in Wahn und Porz, erreichbar über die Buslinien 161 und 162. Eine Kita ist im Stadtteil vorhanden. Der S-Bahnhof Porz-Wahn liegt in der Nachbarschaft und ist per Rad oder Fußweg erreichbar — von dort fahren S12 und S13 direkt in die Kölner Innenstadt und zum Flughafen. Der Flughafen Köln/Bonn ist in unter zehn Minuten mit dem Auto erreichbar.</p>
+          <p class="text-muted leading-relaxed mb-6">Kaufpreise für Eigentumswohnungen liegen bei rund 2.898 €/m² — Wahnheide zählt damit zu den günstigsten Kölner Lagen. Der Markt ist kleinteilig und diskret; ältere Einfamilienhäuser mit Garten in Heidenähe sind die begehrteste Objektklasse. Fluglärm ist ein relevanter Faktor, der in der Lärmkartierung der Stadt Köln nachgeprüft werden sollte.</p>
         </div>
       </div>
       <div class="market-grid">

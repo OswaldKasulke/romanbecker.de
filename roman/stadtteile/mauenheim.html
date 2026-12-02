@@ -237,17 +237,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Mauenheim – Gartenstadt, denkmalgeschützt, idyllisch</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Mauenheim ist mit nur 0,51 km² der kleinste Stadtteil Kölns und liegt eingebettet zwischen Nippes, Weidenpesch und Riehl. Das Herzstück ist die denkmalgeschützte Gartenstadt-Siedlung der GAG aus den 1920er-Jahren mit charakteristischen Backsteinbauten, begrünten Innenhöfen und geschwungenen Straßenzügen. Die Siedlung gilt als eines der besterhaltenen Beispiele für sozialen Wohnungsbau der Weimarer Republik in Deutschland. Ein echter Dorfplatz im Stadtteil fehlt, doch die Innenhöfe der Gartenstadt erfüllen diese Funktion — hier kennt man sich namentlich.</p>
-          <p class="text-muted leading-relaxed mb-6">Die KVB-Linien 12 und 15 verbinden Mauenheim direkt mit Nippes und der Innenstadt; Fahrtzeit bis Dom ca. 20 Minuten. Einkaufen funktioniert hauptsächlich über die Nahversorger in Nippes, die zu Fuß oder per Rad gut erreichbar sind. Kitas im Stadtteil, weiterführende Schulen im angrenzenden Nippes und Weidenpesch.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit 3.793 €/m² liegt Mauenheim über dem Nippes-Schnitt — der Aufpreis erklärt sich durch die extreme Seltenheit: Denkmalschutzimmobilien kommen hier kaum auf den Markt. Wer kauft, hält in der Regel langfristig. Steuerliche AfA-Vorteile durch Denkmalschutz können die Renditerechnung für Kapitalanleger erheblich verbessern.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.97&amp;mlon=6.95#map=13/50.97/6.95" target="_blank" rel="noopener noreferrer"><img src="/img/karten/8b4e9dc80c1311cb.webp" width="960" height="540" alt="Karte von Köln-Mauenheim" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50739 · Bezirk 5 (Nippes), Stadtteil 502</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Mauenheim ist mit nur 0,51 km² der kleinste Stadtteil Kölns und liegt eingebettet zwischen Nippes, Weidenpesch und Riehl. Das Herzstück ist die denkmalgeschützte Gartenstadt-Siedlung der GAG aus den 1920er-Jahren mit charakteristischen Backsteinbauten, begrünten Innenhöfen und geschwungenen Straßenzügen. Die Siedlung gilt als eines der besterhaltenen Beispiele für sozialen Wohnungsbau der Weimarer Republik in Deutschland. Ein echter Dorfplatz im Stadtteil fehlt, doch die Innenhöfe der Gartenstadt erfüllen diese Funktion — hier kennt man sich namentlich.</p>
+          <p class="text-muted leading-relaxed mb-6">Die KVB-Linien 12 und 15 verbinden Mauenheim direkt mit Nippes und der Innenstadt; Fahrtzeit bis Dom ca. 20 Minuten. Einkaufen funktioniert hauptsächlich über die Nahversorger in Nippes, die zu Fuß oder per Rad gut erreichbar sind. Kitas im Stadtteil, weiterführende Schulen im angrenzenden Nippes und Weidenpesch.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit 3.793 €/m² liegt Mauenheim über dem Nippes-Schnitt — der Aufpreis erklärt sich durch die extreme Seltenheit: Denkmalschutzimmobilien kommen hier kaum auf den Markt. Wer kauft, hält in der Regel langfristig. Steuerliche AfA-Vorteile durch Denkmalschutz können die Renditerechnung für Kapitalanleger erheblich verbessern.</p>
         </div>
       </div>
       <div class="market-grid">

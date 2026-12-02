@@ -251,17 +251,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Esch/Auweiler – dörflich, ruhig, grün</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Esch und Auweiler sind zwei historisch gewachsene Dörfer im Nordwesten Kölns, die administrativ zusammengelegt wurden, aber jeweils einen eigenständigen Ortskern behalten haben. Fachwerkhäuser, alte Hofstellen, landwirtschaftliche Flächen und Obstwiesen prägen das Bild — wer von Esch/Auweiler erzählt, muss betonen, dass es sich trotz Kölner Adresse wie echtes Landleben anfühlt.</p>
-          <p class="text-muted leading-relaxed mb-6">GGS Esch versorgt den Stadtteil mit Grundschulplätzen; weiterführende Schulen liegen in Pesch und Chorweiler, erreichbar per Bus 123, 125 und 126. Für Erledigungen des täglichen Bedarfs ist man häufig auf Chorweiler oder Bocklemünd angewiesen — ein Auto ist im Alltag praktisch unverzichtbar. Kitas sind im Stadtteil vorhanden, eine Hausarztpraxis ebenfalls.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit 3.259 €/m² liegt Esch/Auweiler erstaunlich nah an Pesch und Heimersdorf — der Dorfcharakter rechtfertigt den Aufschlag gegenüber Chorweiler. EFH mit Garten auf größerem Grundstück sind hier die gesuchte Typologie, die in dichteren Stadtteilen kaum noch verfügbar ist. Klare Einschränkung: Wer ohne Auto lebt, ist hier strukturell benachteiligt.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=51.0&amp;mlon=6.885#map=13/51.0/6.885" target="_blank" rel="noopener noreferrer"><img src="/img/karten/f7e109bf4e313054.webp" width="960" height="540" alt="Karte von Köln-Esch/Auweiler" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50765 · Bezirk 6 (Chorweiler), Stadtteil 607</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Esch und Auweiler sind zwei historisch gewachsene Dörfer im Nordwesten Kölns, die administrativ zusammengelegt wurden, aber jeweils einen eigenständigen Ortskern behalten haben. Fachwerkhäuser, alte Hofstellen, landwirtschaftliche Flächen und Obstwiesen prägen das Bild — wer von Esch/Auweiler erzählt, muss betonen, dass es sich trotz Kölner Adresse wie echtes Landleben anfühlt.</p>
+          <p class="text-muted leading-relaxed mb-6">GGS Esch versorgt den Stadtteil mit Grundschulplätzen; weiterführende Schulen liegen in Pesch und Chorweiler, erreichbar per Bus 123, 125 und 126. Für Erledigungen des täglichen Bedarfs ist man häufig auf Chorweiler oder Bocklemünd angewiesen — ein Auto ist im Alltag praktisch unverzichtbar. Kitas sind im Stadtteil vorhanden, eine Hausarztpraxis ebenfalls.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit 3.259 €/m² liegt Esch/Auweiler erstaunlich nah an Pesch und Heimersdorf — der Dorfcharakter rechtfertigt den Aufschlag gegenüber Chorweiler. EFH mit Garten auf größerem Grundstück sind hier die gesuchte Typologie, die in dichteren Stadtteilen kaum noch verfügbar ist. Klare Einschränkung: Wer ohne Auto lebt, ist hier strukturell benachteiligt.</p>
         </div>
       </div>
       <div class="market-grid">

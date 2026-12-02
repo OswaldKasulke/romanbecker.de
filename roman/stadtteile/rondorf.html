@@ -266,17 +266,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Rondorf – Dorfcharakter, Neubau, Familienlage im Kölner Süden</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Rondorf liegt im äußersten Süden Kölns und umfasst den alten Ortskern an der Rondorfer Hauptstraße sowie die gewachsenen Siedlungen Hochkirchen und Höningen. Was den Stadtteil von anderen Kölner Familienwohnlagen unterscheidet, ist das echte Dorfleben: Die neogotische Kirche „Heilige Drei Könige" (1899) am Ortskern, der SC Rondorf 1920, das jährliche Turnier „Ganz Rondorf spielt Fußball" und die aktive Dorfgemeinschaft schaffen ein Zusammengehörigkeitsgefühl, das in Neubauquartieren sonst selten ist. Wer aus der Innenstadt hierher zieht, braucht ein bisschen Zeit, um anzukommen — wer ankommt, will meist nicht mehr weg.</p>
-          <p class="text-muted leading-relaxed mb-6">Das Neubaugebiet Rondorf Nord-West (Spatenstich 2025) ist das größte aktuelle Entwicklungsprojekt: 1.300 Wohneinheiten entstehen auf einem ehemaligen Ackerstreifen zwischen der A4 und dem alten Ortskern. Der Städtebauliche Entwurf sieht eine eigene Quartiersplatz-Mitte mit Vollsortimenter, Drogerie, Arztpraxen und Gastronomie vor — bislang fehlte genau das. Parallel plant die Stadt Köln die Verlängerung der Stadtbahn Süd (StadtBahn Süd) von der künftigen Endhaltestelle Arnoldshöhe bis nach Rondorf und Meschenich. Konkrete Baustart-Termine stehen noch unter Finanzierungsvorbehalt, die Vorplanung läuft.</p>
-          <p class="text-muted leading-relaxed mb-6">Ehrlich gesagt hat Rondorf auch seine Schattenseiten. Die Anbindung per ÖPNV ist derzeit der schwache Punkt: Die KVB-Linie 17 (Straßenbahn) endet heute noch in Rodenkirchen und erreicht Rondorf noch nicht direkt — man ist für viele Wege auf den Bus oder das Auto angewiesen. Die A4 sorgt an der Nordseite des Stadtteils für messbaren Lärm, weshalb die Grundstückspreise dort günstiger sind als im alten Ortskern oder rund um die Brühler Landstraße. Ein Stadtteilzentrum mit echtem Einkaufsangebot fehlt im Bestand noch; die Versorgung läuft über REWE und Aldi sowie Einzelhändler entlang der Rondorfer Hauptstraße. Was zählt, sind die Substanz und das Potenzial — und beides ist in Rondorf vorhanden.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.88&amp;mlon=6.96#map=13/50.88/6.96" target="_blank" rel="noopener noreferrer"><img src="/img/karten/bd7db51b20b06ee6.webp" width="960" height="540" alt="Karte von Köln-Rondorf" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50997 · Bezirk 2 (Rodenkirchen), Stadtteil 206</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Rondorf liegt im äußersten Süden Kölns und umfasst den alten Ortskern an der Rondorfer Hauptstraße sowie die gewachsenen Siedlungen Hochkirchen und Höningen. Was den Stadtteil von anderen Kölner Familienwohnlagen unterscheidet, ist das echte Dorfleben: Die neogotische Kirche „Heilige Drei Könige" (1899) am Ortskern, der SC Rondorf 1920, das jährliche Turnier „Ganz Rondorf spielt Fußball" und die aktive Dorfgemeinschaft schaffen ein Zusammengehörigkeitsgefühl, das in Neubauquartieren sonst selten ist. Wer aus der Innenstadt hierher zieht, braucht ein bisschen Zeit, um anzukommen — wer ankommt, will meist nicht mehr weg.</p>
+          <p class="text-muted leading-relaxed mb-6">Das Neubaugebiet Rondorf Nord-West (Spatenstich 2025) ist das größte aktuelle Entwicklungsprojekt: 1.300 Wohneinheiten entstehen auf einem ehemaligen Ackerstreifen zwischen der A4 und dem alten Ortskern. Der Städtebauliche Entwurf sieht eine eigene Quartiersplatz-Mitte mit Vollsortimenter, Drogerie, Arztpraxen und Gastronomie vor — bislang fehlte genau das. Parallel plant die Stadt Köln die Verlängerung der Stadtbahn Süd (StadtBahn Süd) von der künftigen Endhaltestelle Arnoldshöhe bis nach Rondorf und Meschenich. Konkrete Baustart-Termine stehen noch unter Finanzierungsvorbehalt, die Vorplanung läuft.</p>
+          <p class="text-muted leading-relaxed mb-6">Ehrlich gesagt hat Rondorf auch seine Schattenseiten. Die Anbindung per ÖPNV ist derzeit der schwache Punkt: Die KVB-Linie 17 (Straßenbahn) endet heute noch in Rodenkirchen und erreicht Rondorf noch nicht direkt — man ist für viele Wege auf den Bus oder das Auto angewiesen. Die A4 sorgt an der Nordseite des Stadtteils für messbaren Lärm, weshalb die Grundstückspreise dort günstiger sind als im alten Ortskern oder rund um die Brühler Landstraße. Ein Stadtteilzentrum mit echtem Einkaufsangebot fehlt im Bestand noch; die Versorgung läuft über REWE und Aldi sowie Einzelhändler entlang der Rondorfer Hauptstraße. Was zählt, sind die Substanz und das Potenzial — und beides ist in Rondorf vorhanden.</p>
         </div>
       </div>
       <div class="market-grid">

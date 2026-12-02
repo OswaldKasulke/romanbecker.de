@@ -223,17 +223,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Ehrenfeld – Szene, kreativ, urban</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Ehrenfeld hat sich in den letzten zwei Jahrzehnten vom Arbeiterviertel zum angesagtesten Stadtteil Kölns entwickelt. Auf 3,71 km² leben rund 39.467 Menschen (Stand 31.12.2025) — damit ist Ehrenfeld nach Mülheim der bevölkerungsreichste Stadtteil der Stadt. Die Bevölkerungsdichte von über 10.000 Einwohnern pro km² und ein Durchschnittsalter von nur 39,8 Jahren spiegeln den urbanen, jungen Charakter wider.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Venloer Straße ist die pulsierende Hauptachse: Vom Haus Scholzen (Institution seit Jahrzehnten) über das Kebapland (Jan Böhmermann-approved) bis zum Lost Monk mit asiatischer Fusionküche reihen sich Lokale aneinander. Die Körnerstraße ist Ehrenfelds feine Seite — Concept Stores, die VAN DYCK Espressobar, das Café Sehnsucht und kleine Galerien unter wehenden Wimpelketten. Das Heliosgelände mit seinem denkmalgeschützten Leuchtturm von 1895 entwickelt sich zum gemischten Quartier mit der inklusiven Heliosschule.</p>
-          <p class="text-muted leading-relaxed">Der Immobilienmarkt in Ehrenfeld ist heiß umkämpft. Gründerzeit-Altbauten an der Venloer und Subbelrather Straße sind extrem begehrt — Angebote verschwinden oft innerhalb weniger Tage. Der durchschnittliche Quadratmeterpreis für ETW liegt bei ca. 5.078 €/m² (Stand 2025) — je nach Lage und Zustand mit erheblicher Spanne. Die S-Bahn-Station Ehrenfeld (S12, S19) und die Stadtbahnlinien 3, 4 und 13 sorgen für exzellente Anbindung. Ehrlich gesagt: Wer direkt an der Venloer Straße kauft, kauft Lebendigkeit — aber auch Lärm bis 4 Uhr morgens am Wochenende. Die ruhigeren Lagen liegen in den Parallelstraßen: Körnerstraße, Lenauplatz-Umfeld, Bartholomäus-Schink-Straße. Am Bahnhof Ehrenfeld gibt es abends eine sichtbare Drogenszene — kein Drama, aber kein Geheimnis.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.95&amp;mlon=6.915#map=13/50.95/6.915" target="_blank" rel="noopener noreferrer"><img src="/img/karten/9763c3eb5d166323.webp" width="960" height="540" alt="Karte von Köln-Ehrenfeld" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50823, 50825, 50827 · Bezirk 4 (Ehrenfeld), Stadtteil 401</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Ehrenfeld hat sich in den letzten zwei Jahrzehnten vom Arbeiterviertel zum angesagtesten Stadtteil Kölns entwickelt. Auf 3,71 km² leben rund 39.467 Menschen (Stand 31.12.2025) — damit ist Ehrenfeld nach Mülheim der bevölkerungsreichste Stadtteil der Stadt. Die Bevölkerungsdichte von über 10.000 Einwohnern pro km² und ein Durchschnittsalter von nur 39,8 Jahren spiegeln den urbanen, jungen Charakter wider.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Venloer Straße ist die pulsierende Hauptachse: Vom Haus Scholzen (Institution seit Jahrzehnten) über das Kebapland (Jan Böhmermann-approved) bis zum Lost Monk mit asiatischer Fusionküche reihen sich Lokale aneinander. Die Körnerstraße ist Ehrenfelds feine Seite — Concept Stores, die VAN DYCK Espressobar, das Café Sehnsucht und kleine Galerien unter wehenden Wimpelketten. Das Heliosgelände mit seinem denkmalgeschützten Leuchtturm von 1895 entwickelt sich zum gemischten Quartier mit der inklusiven Heliosschule.</p>
+          <p class="text-muted leading-relaxed">Der Immobilienmarkt in Ehrenfeld ist heiß umkämpft. Gründerzeit-Altbauten an der Venloer und Subbelrather Straße sind extrem begehrt — Angebote verschwinden oft innerhalb weniger Tage. Der durchschnittliche Quadratmeterpreis für ETW liegt bei ca. 5.078 €/m² (Stand 2025) — je nach Lage und Zustand mit erheblicher Spanne. Die S-Bahn-Station Ehrenfeld (S12, S19) und die Stadtbahnlinien 3, 4 und 13 sorgen für exzellente Anbindung. Ehrlich gesagt: Wer direkt an der Venloer Straße kauft, kauft Lebendigkeit — aber auch Lärm bis 4 Uhr morgens am Wochenende. Die ruhigeren Lagen liegen in den Parallelstraßen: Körnerstraße, Lenauplatz-Umfeld, Bartholomäus-Schink-Straße. Am Bahnhof Ehrenfeld gibt es abends eine sichtbare Drogenszene — kein Drama, aber kein Geheimnis.</p>
         </div>
       </div>
       <div class="market-grid">

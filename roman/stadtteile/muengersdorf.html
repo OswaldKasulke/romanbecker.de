@@ -266,17 +266,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Müngersdorf – Stadtwald, Sportpark, Villen und ein Stadion</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Müngersdorf liegt westlich der Innenstadt im Bezirk <a href="lindenthal.html" style="color:inherit;">Lindenthal</a> und ist räumlich dreigeteilt: Im Norden der Sportpark mit dem RheinEnergieStadion (50.000 Plätze), der Deutschen Sporthochschule Köln und dem Olympiastützpunkt. Im Süden das ruhige Wohngebiet Alt-Müngersdorf rund um den Alten Militärring, mit Villen und Einfamilienhäusern der 1920er- bis 1960er-Jahre. Dazwischen die Aachener Straße — eine der ältesten Verkehrsachsen Kölns, die den Stadtteil in unter 15 Minuten mit dem Hbf verbindet. Die KVB-Linie 1 fährt die Aachener Straße entlang und macht Müngersdorf zur am besten an die Innenstadt angebundenen grünen Wohnlage der Westseite.</p>
-          <p class="text-muted leading-relaxed mb-6">Die bevorzugten Wohnlagen liegen nördlich des Brauweilerwegs und im sogenannten <a href="malerviertel.html">Malerviertel</a> zwischen Altem Militärring und Egelspfad — dort, wo die Straßen ruhig sind, die Grundstücke groß und der Stadtwald fußläufig erreichbar ist. Am Decksteiner Weiher gibt es das „Haus am See" (Bachemer Landstraße 420), ein Familienbetrieb seit 1982 mit Biergarten-Terrasse direkt am Wasser und Ruder- und Tretbootverleih — ein Freizeitangebot, das Müngersdorfer gern als eigenen Geheimtipp behandeln. Der Kölner Stadtwald grenzt unmittelbar an den Stadtteil und ist auch an Wochentagen überraschend menschenleer.</p>
-          <p class="text-muted leading-relaxed mb-6">Das Stadion ist der Trade-off, über den man ehrlich reden muss. An den rund 17 Heimspieltagen des 1. FC Köln pro Saison sperrt die Stadt Köln die Wohnstraßen in einem ausgedehnten Schutzbereich — drei Stunden vor Anpfiff, teils länger. Anwohner mit Parkausweis kommen rein, alle anderen nicht. Das System funktioniert besser als früher, aber Durchfahrtsverkehr, Gehwegparker und orientierungslose Fans begleiten den Spieltag trotzdem. Wer nicht gelegentlich spontane Einschränkungen akzeptieren will, sollte die Wohnlage in Stadionnähe sorgfältig prüfen. Wer den FC-Alltag als Teil des Quartierlebens begreift — oder einfach selber Fan ist — lebt hier mit echtem Charakter.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.942&amp;mlon=6.89#map=13/50.942/6.89" target="_blank" rel="noopener noreferrer"><img src="/img/karten/369208201ec6806a.webp" width="960" height="540" alt="Karte von Köln-Müngersdorf" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50933 · Bezirk 3 (Lindenthal), Stadtteil 305</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Müngersdorf liegt westlich der Innenstadt im Bezirk <a href="lindenthal.html" style="color:inherit;">Lindenthal</a> und ist räumlich dreigeteilt: Im Norden der Sportpark mit dem RheinEnergieStadion (50.000 Plätze), der Deutschen Sporthochschule Köln und dem Olympiastützpunkt. Im Süden das ruhige Wohngebiet Alt-Müngersdorf rund um den Alten Militärring, mit Villen und Einfamilienhäusern der 1920er- bis 1960er-Jahre. Dazwischen die Aachener Straße — eine der ältesten Verkehrsachsen Kölns, die den Stadtteil in unter 15 Minuten mit dem Hbf verbindet. Die KVB-Linie 1 fährt die Aachener Straße entlang und macht Müngersdorf zur am besten an die Innenstadt angebundenen grünen Wohnlage der Westseite.</p>
+          <p class="text-muted leading-relaxed mb-6">Die bevorzugten Wohnlagen liegen nördlich des Brauweilerwegs und im sogenannten <a href="malerviertel.html">Malerviertel</a> zwischen Altem Militärring und Egelspfad — dort, wo die Straßen ruhig sind, die Grundstücke groß und der Stadtwald fußläufig erreichbar ist. Am Decksteiner Weiher gibt es das „Haus am See" (Bachemer Landstraße 420), ein Familienbetrieb seit 1982 mit Biergarten-Terrasse direkt am Wasser und Ruder- und Tretbootverleih — ein Freizeitangebot, das Müngersdorfer gern als eigenen Geheimtipp behandeln. Der Kölner Stadtwald grenzt unmittelbar an den Stadtteil und ist auch an Wochentagen überraschend menschenleer.</p>
+          <p class="text-muted leading-relaxed mb-6">Das Stadion ist der Trade-off, über den man ehrlich reden muss. An den rund 17 Heimspieltagen des 1. FC Köln pro Saison sperrt die Stadt Köln die Wohnstraßen in einem ausgedehnten Schutzbereich — drei Stunden vor Anpfiff, teils länger. Anwohner mit Parkausweis kommen rein, alle anderen nicht. Das System funktioniert besser als früher, aber Durchfahrtsverkehr, Gehwegparker und orientierungslose Fans begleiten den Spieltag trotzdem. Wer nicht gelegentlich spontane Einschränkungen akzeptieren will, sollte die Wohnlage in Stadionnähe sorgfältig prüfen. Wer den FC-Alltag als Teil des Quartierlebens begreift — oder einfach selber Fan ist — lebt hier mit echtem Charakter.</p>
         </div>
       </div>
       <div class="market-grid">

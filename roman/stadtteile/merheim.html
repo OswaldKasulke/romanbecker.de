@@ -251,17 +251,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Merheim – Krankenhaus, Familien, ruhig</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Merheim (PLZ 51109) ist vor allem durch das Kliniken Köln Merheim bekannt — ein Maximalversorger und Lehrkrankenhaus mit 724 Betten, der größte Arbeitgeber des Stadtteils. Abseits der Klinikinstitutionen ist Merheim ein ruhiges Wohngebiet mit Einfamilienhäusern, Doppelhaushälften und kleineren Mehrfamilienhäusern entlang der Olpener Straße. Die Merheimer Heide bietet Naherholung direkt vor der Tür.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Stadtbahn-Linie 1 hält in Merheim; die Buslinien 157 und 158 ergänzen die Anbindung. Die KGS Fußfallstraße und ein geplanter GGS-Neubau decken die Grundschulversorgung ab; das Heinrich-Heine-Gymnasium ist gut erreichbar. Für medizinische Versorgung ist Merheim einzigartig: Die Notaufnahme des Krankenhauses Merheim ist praktisch in Gehweite.</p>
-          <p class="text-muted leading-relaxed mb-6">Immobilienseitig liegt Merheim günstiger als Dellbrück oder Holweide. Eigentumswohnungen bewegen sich um 3.415 Euro/m², Einfamilienhäuser teils darüber. Die Nachfrage kommt überwiegend von Familien, die Ruhe und grüne Umgebung suchen; Wertsteigerungen verlaufen moderat aber stetig.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.955&amp;mlon=7.05#map=13/50.955/7.05" target="_blank" rel="noopener noreferrer"><img src="/img/karten/e47bcb357e314fea.webp" width="960" height="540" alt="Karte von Köln-Merheim" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51109 · Bezirk 8 (Kalk), Stadtteil 806</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Merheim (PLZ 51109) ist vor allem durch das Kliniken Köln Merheim bekannt — ein Maximalversorger und Lehrkrankenhaus mit 724 Betten, der größte Arbeitgeber des Stadtteils. Abseits der Klinikinstitutionen ist Merheim ein ruhiges Wohngebiet mit Einfamilienhäusern, Doppelhaushälften und kleineren Mehrfamilienhäusern entlang der Olpener Straße. Die Merheimer Heide bietet Naherholung direkt vor der Tür.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Stadtbahn-Linie 1 hält in Merheim; die Buslinien 157 und 158 ergänzen die Anbindung. Die KGS Fußfallstraße und ein geplanter GGS-Neubau decken die Grundschulversorgung ab; das Heinrich-Heine-Gymnasium ist gut erreichbar. Für medizinische Versorgung ist Merheim einzigartig: Die Notaufnahme des Krankenhauses Merheim ist praktisch in Gehweite.</p>
+          <p class="text-muted leading-relaxed mb-6">Immobilienseitig liegt Merheim günstiger als Dellbrück oder Holweide. Eigentumswohnungen bewegen sich um 3.415 Euro/m², Einfamilienhäuser teils darüber. Die Nachfrage kommt überwiegend von Familien, die Ruhe und grüne Umgebung suchen; Wertsteigerungen verlaufen moderat aber stetig.</p>
         </div>
       </div>
       <div class="market-grid">

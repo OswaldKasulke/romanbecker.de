@@ -243,17 +243,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Immendorf – dörflich, ruhig, günstig</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Immendorf ist mit rund 2.100 Einwohnern einer der kleinsten Stadtteile Kölns und hat seinen Dorfcharakter vollständig bewahrt. Im Zentrum steht die Pfarrkirche St. Servatius, daneben der Dorfplatz und der Sportplatz des SV Immendorf, der als sozialer Treffpunkt für die gesamte Nachbarschaft dient. Die Bebauung besteht fast ausschließlich aus freistehenden Einfamilienhäusern und Doppelhaushälften auf großzügigen Grundstücken.</p>
-          <p class="text-muted leading-relaxed mb-6">Eine eigene Grundschule ist vorhanden — die Schule IM Süden, Standort Immendorf (Grundschulverbund Immendorf-Meschenich, Godorfer Str. 29), ebenso die Kath. Kita St. Servatius. Weiterführende Schulen liegen in Rondorf oder Rodenkirchen — Buslinien 135 und 183 sowie die A555-Auffahrt bei Godorf verbinden den Ort mit dem Rest der Stadt. Supermärkte sind nicht im Ort; REWE Rondorf ist etwa 2 km entfernt und ohne Auto kaum erreichbar.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit 3.615 €/m² für freistehende Häuser und 3.568 €/m² für Reihenmittelhäuser ist Immendorf einer der günstigsten Standorte im gesamten Bezirk Rodenkirchen — und einer der günstigsten im Kölner Stadtgebiet insgesamt. Das Preisniveau ist fair für das, was geboten wird: kein Stadtflair, keine Gastro, keine Rhein-Nähe, aber echte Ruhe, Platz und Nachbarschaft für Familien mit kleinem Budget.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.88&amp;mlon=6.97#map=13/50.88/6.97" target="_blank" rel="noopener noreferrer"><img src="/img/karten/297d5114c32db869.webp" width="960" height="540" alt="Karte von Köln-Immendorf" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50997 · Bezirk 2 (Rodenkirchen), Stadtteil 212</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Immendorf ist mit rund 2.100 Einwohnern einer der kleinsten Stadtteile Kölns und hat seinen Dorfcharakter vollständig bewahrt. Im Zentrum steht die Pfarrkirche St. Servatius, daneben der Dorfplatz und der Sportplatz des SV Immendorf, der als sozialer Treffpunkt für die gesamte Nachbarschaft dient. Die Bebauung besteht fast ausschließlich aus freistehenden Einfamilienhäusern und Doppelhaushälften auf großzügigen Grundstücken.</p>
+          <p class="text-muted leading-relaxed mb-6">Eine eigene Grundschule ist vorhanden — die Schule IM Süden, Standort Immendorf (Grundschulverbund Immendorf-Meschenich, Godorfer Str. 29), ebenso die Kath. Kita St. Servatius. Weiterführende Schulen liegen in Rondorf oder Rodenkirchen — Buslinien 135 und 183 sowie die A555-Auffahrt bei Godorf verbinden den Ort mit dem Rest der Stadt. Supermärkte sind nicht im Ort; REWE Rondorf ist etwa 2 km entfernt und ohne Auto kaum erreichbar.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit 3.615 €/m² für freistehende Häuser und 3.568 €/m² für Reihenmittelhäuser ist Immendorf einer der günstigsten Standorte im gesamten Bezirk Rodenkirchen — und einer der günstigsten im Kölner Stadtgebiet insgesamt. Das Preisniveau ist fair für das, was geboten wird: kein Stadtflair, keine Gastro, keine Rhein-Nähe, aber echte Ruhe, Platz und Nachbarschaft für Familien mit kleinem Budget.</p>
         </div>
       </div>
       <div class="market-grid">

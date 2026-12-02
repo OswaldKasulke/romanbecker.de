@@ -195,15 +195,21 @@
     <div class="container">
       <span class="section-label">Quartiersprofil</span>
       <h2>Rheinauhafen – Wohnlage im Überblick</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Der Rheinauhafen ist kein eigenständiger Stadtteil, sondern das Premiumquartier innerhalb von Köln-Altstadt-Süd. Das ca. 2 km lange und 200 m breite Hafenareal erstreckt sich vom Schokoladenmuseum bis zur Südbrücke direkt am Rheinufer.</p><p class='text-muted leading-relaxed mb-6'>Die Kranhäuser — drei markante Gebäude in L-Form, die historische Hafenkräne imitieren — sind das architektonische Symbol des Quartiers und beherbergen Büroflächen ebenso wie exklusive Wohnungen. Preise von 9.000–14.000 €/m² sind im Kran-Segment keine Seltenheit. Für das Gesamtquartier gelten die Marktdaten von Altstadt-Süd als Richtwert.</p><p class='text-muted leading-relaxed mb-6'>Der Rheinauhafen ist stark durch Büro- und Wohnmischnutzung geprägt. Medienagenturen, Unternehmensberatungen und Technologiefirmen haben sich hier angesiedelt. Das erzeugt Lebendigkeit, aber auch einen kommerziellen Charakter, der sich von traditionellen Wohnvierteln unterscheidet.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.9283&amp;mlon=6.9618#map=13/50.9283/6.9618" target="_blank" rel="noopener noreferrer"><img src="/img/karten/85f3ac3305fd9396.webp" width="960" height="540" alt="Karte von Rheinauhafen" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50678 · Köln-Altstadt-Süd</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Der Rheinauhafen ist kein eigenständiger Stadtteil, sondern das Premiumquartier innerhalb von Köln-Altstadt-Süd. Das ca. 2 km lange und 200 m breite Hafenareal erstreckt sich vom Schokoladenmuseum bis zur Südbrücke direkt am Rheinufer.</p><p class='text-muted leading-relaxed mb-6'>Die Kranhäuser — drei markante Gebäude in L-Form, die historische Hafenkräne imitieren — sind das architektonische Symbol des Quartiers und beherbergen Büroflächen ebenso wie exklusive Wohnungen. Preise von 9.000–14.000 €/m² sind im Kran-Segment keine Seltenheit. Für das Gesamtquartier gelten die Marktdaten von Altstadt-Süd als Richtwert.</p><p class='text-muted leading-relaxed mb-6'>Der Rheinauhafen ist stark durch Büro- und Wohnmischnutzung geprägt. Medienagenturen, Unternehmensberatungen und Technologiefirmen haben sich hier angesiedelt. Das erzeugt Lebendigkeit, aber auch einen kommerziellen Charakter, der sich von traditionellen Wohnvierteln unterscheidet.</p>
         </div>
       </div>
     </div>

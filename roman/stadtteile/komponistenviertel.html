@@ -195,15 +195,21 @@
     <div class="container">
       <span class="section-label">Quartiersprofil</span>
       <h2>Komponistenviertel – Wohnlage im Überblick</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Das Komponistenviertel ist ein Veedel innerhalb von Neustadt-Süd — rund um die nach Komponisten benannten Straßen zwischen Zülpicher Platz und Hohenstaufenring. Die Marktdaten entsprechen dem Niveau der Neustadt-Süd (PLZ 50674).</p><p class='text-muted leading-relaxed mb-6'>Das Viertel zeichnet sich durch eine Mischung aus Gründerzeit- und Nachkriegsbauten aus, ruhige Straßen und eine familienfreundliche Atmosphäre. Im Vergleich zum lebhaften Kwartier Latäng ist das Komponistenviertel etwas ruhiger — aber ebenso gut erschlossen.</p><p class='text-muted leading-relaxed mb-6'>Die Lage zwischen Ring und <a href="neustadt-sued.html" style="color:inherit;">Volksgarten</a> macht das Viertel attraktiv: Kurze Wege zu Universität, Gastronomie und Innenstadt, gleichzeitig ruhiges Wohnen in gründerzeitlichen Seitenstraßen.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.928&amp;mlon=6.936#map=15/50.928/6.936" target="_blank" rel="noopener noreferrer"><img src="/img/karten/33e67ba5b0de93b6.webp" width="960" height="540" alt="Karte vom Komponistenviertel" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50674 · Köln-Neustadt-Süd</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Das Komponistenviertel ist ein Veedel innerhalb von Neustadt-Süd — rund um die nach Komponisten benannten Straßen zwischen Zülpicher Platz und Hohenstaufenring. Die Marktdaten entsprechen dem Niveau der Neustadt-Süd (PLZ 50674).</p><p class='text-muted leading-relaxed mb-6'>Das Viertel zeichnet sich durch eine Mischung aus Gründerzeit- und Nachkriegsbauten aus, ruhige Straßen und eine familienfreundliche Atmosphäre. Im Vergleich zum lebhaften Kwartier Latäng ist das Komponistenviertel etwas ruhiger — aber ebenso gut erschlossen.</p><p class='text-muted leading-relaxed mb-6'>Die Lage zwischen Ring und <a href="neustadt-sued.html" style="color:inherit;">Volksgarten</a> macht das Viertel attraktiv: Kurze Wege zu Universität, Gastronomie und Innenstadt, gleichzeitig ruhiges Wohnen in gründerzeitlichen Seitenstraßen.</p>
         </div>
       </div>
     </div>

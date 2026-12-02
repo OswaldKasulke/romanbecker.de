@@ -259,17 +259,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Weiden – ruhig, Familien, S-Bahn</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Weiden liegt im westlichen Stadtbezirk Lindenthal, eingeklemmt zwischen dem noblen Junkersdorf im Osten und dem noch ruhigeren Lövenich im Westen. Der Stadtteil ist geprägt von gewachsener Einfamilienhaussiedlung aus den 1950er bis 1970er Jahren, unterbrochen von neueren Reihenhauszeilen und einzelnen Neubaugebieten, die in den letzten Jahren vor allem an der Peripherie entstanden sind. Das Zentrum — wenn man es so nennen darf — ist das Weidener Zentrum rund um die Aachener Straße mit Nahversorger, Apotheke und einigen Dienstleistern. Ein Veedel-Flair wie in <a href="suelz.html" style="color:inherit;">Sülz</a> oder <a href="ehrenfeld.html" style="color:inherit;">Ehrenfeld</a> hat das nicht, aber wer hier wohnt, sucht das auch nicht.</p>
-          <p class="text-muted leading-relaxed mb-6">Verkehrstechnisch ist Weiden besser aufgestellt als sein Image vermuten lässt: Die S-Bahn-Haltestelle Weiden-West liegt auf den Linien S12 und S19 und bringt Fahrgäste in rund 18 bis 20 Minuten zum Hauptbahnhof — ohne Umsteigen. Die Buslinien 144 und 145 erschließen den Stadtteil weiter Richtung Ossendorf und Müngersdorf. Autofahrer schätzen die schnelle Anbindung an die A1 und A4 über die Aachener Straße. Der äußere Grüngürtel ist fußläufig erreichbar, und wer mit dem Fahrrad in Richtung Stadtwald oder Decksteiner Weiher will, braucht keine 20 Minuten. Schulinfrastruktur ist vorhanden: GGS Weiden, Albert-Schweitzer-Schule, Clarenhofschule und das Georg-Büchner-Gymnasium plus mehrere Kitas decken den Grundbedarf ab.</p>
-          <p class="text-muted leading-relaxed mb-6">Was Weiden nicht hat, sollte man ehrlich benennen: Gastronomie ist überschaubar, ein eigentliches Ortszentrum fehlt, und abends ist es ruhig — sehr ruhig. Wer abends spontan ausgehen oder auf einen echten Wochenmarkt möchte, fährt nach Müngersdorf oder Sülz. Die Autoabhängigkeit ist real: Wer kein Auto hat, kommt zurecht, muss aber auf manches verzichten. Dafür sind die Preise — rund 3.368 Euro pro Quadratmeter für Eigentumswohnungen, 5.030 Euro für freistehende Häuser und 4.969 Euro für Doppelhaushälften — im Bezirk Lindenthal vergleichsweise moderat.zeigt, dass der Markt stabil ist und Weiden von der Aufwertung im gesamten Kölner Westen profitiert.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.948&amp;mlon=6.86#map=13/50.948/6.86" target="_blank" rel="noopener noreferrer"><img src="/img/karten/e4af3387e7216d65.webp" width="960" height="540" alt="Karte von Köln-Weiden" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50858, 50859 · Bezirk 3 (Lindenthal), Stadtteil 307</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Weiden liegt im westlichen Stadtbezirk Lindenthal, eingeklemmt zwischen dem noblen Junkersdorf im Osten und dem noch ruhigeren Lövenich im Westen. Der Stadtteil ist geprägt von gewachsener Einfamilienhaussiedlung aus den 1950er bis 1970er Jahren, unterbrochen von neueren Reihenhauszeilen und einzelnen Neubaugebieten, die in den letzten Jahren vor allem an der Peripherie entstanden sind. Das Zentrum — wenn man es so nennen darf — ist das Weidener Zentrum rund um die Aachener Straße mit Nahversorger, Apotheke und einigen Dienstleistern. Ein Veedel-Flair wie in <a href="suelz.html" style="color:inherit;">Sülz</a> oder <a href="ehrenfeld.html" style="color:inherit;">Ehrenfeld</a> hat das nicht, aber wer hier wohnt, sucht das auch nicht.</p>
+          <p class="text-muted leading-relaxed mb-6">Verkehrstechnisch ist Weiden besser aufgestellt als sein Image vermuten lässt: Die S-Bahn-Haltestelle Weiden-West liegt auf den Linien S12 und S19 und bringt Fahrgäste in rund 18 bis 20 Minuten zum Hauptbahnhof — ohne Umsteigen. Die Buslinien 144 und 145 erschließen den Stadtteil weiter Richtung Ossendorf und Müngersdorf. Autofahrer schätzen die schnelle Anbindung an die A1 und A4 über die Aachener Straße. Der äußere Grüngürtel ist fußläufig erreichbar, und wer mit dem Fahrrad in Richtung Stadtwald oder Decksteiner Weiher will, braucht keine 20 Minuten. Schulinfrastruktur ist vorhanden: GGS Weiden, Albert-Schweitzer-Schule, Clarenhofschule und das Georg-Büchner-Gymnasium plus mehrere Kitas decken den Grundbedarf ab.</p>
+          <p class="text-muted leading-relaxed mb-6">Was Weiden nicht hat, sollte man ehrlich benennen: Gastronomie ist überschaubar, ein eigentliches Ortszentrum fehlt, und abends ist es ruhig — sehr ruhig. Wer abends spontan ausgehen oder auf einen echten Wochenmarkt möchte, fährt nach Müngersdorf oder Sülz. Die Autoabhängigkeit ist real: Wer kein Auto hat, kommt zurecht, muss aber auf manches verzichten. Dafür sind die Preise — rund 3.368 Euro pro Quadratmeter für Eigentumswohnungen, 5.030 Euro für freistehende Häuser und 4.969 Euro für Doppelhaushälften — im Bezirk Lindenthal vergleichsweise moderat.zeigt, dass der Markt stabil ist und Weiden von der Aufwertung im gesamten Kölner Westen profitiert.</p>
         </div>
       </div>
       <div class="market-grid">

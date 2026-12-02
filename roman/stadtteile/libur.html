@@ -222,17 +222,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Libur – kleinstes Veedel, dörflich, ruhig</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Libur ist mit rund 1.145 Einwohnern der kleinste Kölner Stadtteil — ein echtes Dorf südlich von Grengel, das sich um einen alten Ortskern mit historischem Charakter gruppiert. Das Weingut Libur ist ein bekanntes Aushängeschild des Stadtteils und verleiht Libur eine Eigenständigkeit, die weit über seine geringe Einwohnerzahl hinausgeht. Landwirtschaftliche Flächen, Obstwiesen und die Nähe zur Wahner Heide prägen das Bild.</p>
-          <p class="text-muted leading-relaxed mb-6">Libur hat faktisch keine eigene Infrastruktur: keine Grundschule, kein vollständiger Nahversorger, keine Arztpraxis — alles liegt in Grengel, Lind oder Porz, erreichbar über den Bus 501. Für Autofahrer ist die A59 über Lind erreichbar, der S-Bahnhof Porz liegt etwa fünf Kilometer entfernt. Das Naturschutzgebiet Wahner Heide liegt fußläufig erreichbar.</p>
-          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Libur ist sehr kleinteilig: Objekte kommen selten auf den Markt, da viele Häuser über Generationen im Familienbesitz bleiben. Kaufpreise liegen unter dem Kölner Durchschnitt, der tatsächliche Markt ist aber kaum zu beobachten. Libur spricht eine sehr spezifische Käufergruppe an — Menschen, die bewusst das kleinstädtische Dorfleben innerhalb der Kölner Stadtgrenzen suchen.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.88&amp;mlon=7.055#map=13/50.88/7.055" target="_blank" rel="noopener noreferrer"><img src="/img/karten/4b43a3c48f11c485.webp" width="960" height="540" alt="Karte von Köln-Libur" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51147 · Bezirk 7 (Porz), Stadtteil 713</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Libur ist mit rund 1.145 Einwohnern der kleinste Kölner Stadtteil — ein echtes Dorf südlich von Grengel, das sich um einen alten Ortskern mit historischem Charakter gruppiert. Das Weingut Libur ist ein bekanntes Aushängeschild des Stadtteils und verleiht Libur eine Eigenständigkeit, die weit über seine geringe Einwohnerzahl hinausgeht. Landwirtschaftliche Flächen, Obstwiesen und die Nähe zur Wahner Heide prägen das Bild.</p>
+          <p class="text-muted leading-relaxed mb-6">Libur hat faktisch keine eigene Infrastruktur: keine Grundschule, kein vollständiger Nahversorger, keine Arztpraxis — alles liegt in Grengel, Lind oder Porz, erreichbar über den Bus 501. Für Autofahrer ist die A59 über Lind erreichbar, der S-Bahnhof Porz liegt etwa fünf Kilometer entfernt. Das Naturschutzgebiet Wahner Heide liegt fußläufig erreichbar.</p>
+          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Libur ist sehr kleinteilig: Objekte kommen selten auf den Markt, da viele Häuser über Generationen im Familienbesitz bleiben. Kaufpreise liegen unter dem Kölner Durchschnitt, der tatsächliche Markt ist aber kaum zu beobachten. Libur spricht eine sehr spezifische Käufergruppe an — Menschen, die bewusst das kleinstädtische Dorfleben innerhalb der Kölner Stadtgrenzen suchen.</p>
         </div>
       </div>
       <div class="market-grid">

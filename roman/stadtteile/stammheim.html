@@ -230,17 +230,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Stammheim – Rhein, ruhig, naturnahe</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Stammheim (PLZ 51061) liegt am rechten Rheinufer im Norden des Bezirks Mülheim — ein dörflich geprägter Stadtteil mit dem Stammheimer Schlosspark (12 ha, angelegt 1830 von M. F. Weyhe) direkt am Rhein und der romanischen Kirche St. Mariä Geburt (11. Jahrhundert) als historischen Ankerpunkten. Felder, Wiesen und Rheinuferpromenade vermitteln einen Charakter, der eher an eine rheinische Kleinstadt erinnert als an eine Kölner Adresse.</p>
-          <p class="text-muted leading-relaxed mb-6">Die S-Bahn-Station Stammheim (S6) ist die ÖPNV-Stärke des Stadtteils: rund 14 Minuten zum Kölner Hauptbahnhof, ohne Umsteigen. Die Buslinien 151, 152, 153, 155 und 156 ergänzen die Anbindung. Die GGS Ricarda-Huch-Straße (Familiengrundschulzentrum) und die KGS Diependahlstraße decken die schulische Grundversorgung ab; für Gymnasien ist Mülheim die erste Anlaufstelle.</p>
-          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Stammheim profitiert von der S-Bahn-Stärke: Eigentumswohnungen um 3.489 Euro/m² sind für die ruhige Rheinlage und die direkte S-Bahn-Verbindung in die Innenstadt ein solides Angebot. Die JVA Stammheim ist bekannt, beeinflusst den alltäglichen Wohncharakter aber kaum; der Schlosspark und die Rheinuferpromenade sind die dominanten Merkmale.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.99&amp;mlon=6.98#map=13/50.99/6.98" target="_blank" rel="noopener noreferrer"><img src="/img/karten/23a81696115c6fda.webp" width="960" height="540" alt="Karte von Köln-Stammheim" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51061, 51063 · Bezirk 9 (Mülheim), Stadtteil 908</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Stammheim (PLZ 51061) liegt am rechten Rheinufer im Norden des Bezirks Mülheim — ein dörflich geprägter Stadtteil mit dem Stammheimer Schlosspark (12 ha, angelegt 1830 von M. F. Weyhe) direkt am Rhein und der romanischen Kirche St. Mariä Geburt (11. Jahrhundert) als historischen Ankerpunkten. Felder, Wiesen und Rheinuferpromenade vermitteln einen Charakter, der eher an eine rheinische Kleinstadt erinnert als an eine Kölner Adresse.</p>
+          <p class="text-muted leading-relaxed mb-6">Die S-Bahn-Station Stammheim (S6) ist die ÖPNV-Stärke des Stadtteils: rund 14 Minuten zum Kölner Hauptbahnhof, ohne Umsteigen. Die Buslinien 151, 152, 153, 155 und 156 ergänzen die Anbindung. Die GGS Ricarda-Huch-Straße (Familiengrundschulzentrum) und die KGS Diependahlstraße decken die schulische Grundversorgung ab; für Gymnasien ist Mülheim die erste Anlaufstelle.</p>
+          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Stammheim profitiert von der S-Bahn-Stärke: Eigentumswohnungen um 3.489 Euro/m² sind für die ruhige Rheinlage und die direkte S-Bahn-Verbindung in die Innenstadt ein solides Angebot. Die JVA Stammheim ist bekannt, beeinflusst den alltäglichen Wohncharakter aber kaum; der Schlosspark und die Rheinuferpromenade sind die dominanten Merkmale.</p>
         </div>
       </div>
       <div class="market-grid">

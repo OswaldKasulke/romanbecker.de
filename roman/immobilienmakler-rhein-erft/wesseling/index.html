@@ -128,16 +128,22 @@
     <div class="container">
       <span class="section-label">Stadtprofil</span>
       <h2>Wesseling – Immobilienmarkt und Wohnlagen im Überblick</h2>
-      <div class="grid-2 mb-12">
-        <div><p class="text-muted leading-relaxed mb-6">Wesseling liegt am westlichen Rheinufer, südlich von Köln und nördlich von Brühl. Die Stadt ist Teil des Rhein-Erft-Kreises und bietet direkte S-Bahn-Verbindungen nach Köln (ca. 20 Min.) und Bonn (ca. 20 Min.). Die Chemieindustrie (Shell, Lyondell Basell) ist wichtigster Arbeitgeber. Die Rheinlage mit Promenade und Bootsanleger macht Wesseling attraktiv. Preise sind moderat — günstiger als Köln oder Brühl bei ähnlicher Pendlerlage.</p>
-          <h3>Rheinstadt zwischen Köln und Bonn</h3>
-          <p class="text-muted leading-relaxed"><strong>Aktiv in Wesseling:</strong> Einfamilienhäuser · Eigentumswohnungen · Reihenhäuser</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.834&amp;mlon=6.977#map=12/50.834/6.977" target="_blank" rel="noopener noreferrer"><img src="/img/karten/d7427d9811580103.webp" width="960" height="540" alt="Karte von Wesseling" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50389 · Rhein-Erft-Kreis</p>
+        </div>
+        <div class="profile-flow__text"><p class="text-muted leading-relaxed mb-6">Wesseling liegt am westlichen Rheinufer, südlich von Köln und nördlich von Brühl. Die Stadt ist Teil des Rhein-Erft-Kreises und bietet direkte S-Bahn-Verbindungen nach Köln (ca. 20 Min.) und Bonn (ca. 20 Min.). Die Chemieindustrie (Shell, Lyondell Basell) ist wichtigster Arbeitgeber. Die Rheinlage mit Promenade und Bootsanleger macht Wesseling attraktiv. Preise sind moderat — günstiger als Köln oder Brühl bei ähnlicher Pendlerlage.</p>
+          <h3>Rheinstadt zwischen Köln und Bonn</h3>
+          <p class="text-muted leading-relaxed"><strong>Aktiv in Wesseling:</strong> Einfamilienhäuser · Eigentumswohnungen · Reihenhäuser</p>
         </div>
       </div>
       <div class="market-grid">

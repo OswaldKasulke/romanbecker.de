@@ -230,17 +230,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Bickendorf – ruhig, aufstrebend, bezahlbar</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Bickendorf liegt nordwestlich von Ehrenfeld im Bezirk Ehrenfeld — PLZ 50827 — und trägt eine unverwechselbare bauhistorische Signatur: die Rosenhof-Siedlung („Bickendorf II“), ab 1923 von Caspar Maria Grod und Wilhelm Riphahn im Stil der Neuen Sachlichkeit errichtet. Die Siedlung rund um den Akazienweg und die Kirche St. Dreikönigen entstand als geschlossenes Wohnprojekt für Arbeiterfamilien und steht seit 1996 als Ensemble unter Denkmalschutz. Ergänzt wird sie von der älteren GAG-Siedlung „Bickendorf I“ (ab 1915, Motto „Lich, Luff un Bäumcher“) mit ihren Einfamilienhäusern. Einheitliche Fassaden, Innenhöfe und begrünte Hintergärten verleihen dem Viertel einen eigenen, soliden Charakter — weit entfernt vom anonymen Plattenbau.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Gemeinschaftsgrundschule Erlenweg versorgt den Stadtteil mit Grundschulplätzen; das nächste Gymnasium liegt in Ehrenfeld oder Neuehrenfeld, beides mit Stadtbahn erreichbar. Die Linien 3 und 4 auf der Venloer Straße binden Bickendorf direkt an die Kölner Innenstadt an; Dom/Hauptbahnhof werden von den Linien 5, 16 und 18 bedient, dorthin ist ein Umstieg nötig (ca. 15–20 Min.). Die Busse 139, 140, 141 und 143 ergänzen die Feinerschließung. Nahversorgung ist gut: REWE und Aldi auf der Venloer Straße, Bäckereien, Kioske und zunehmend Cafés und Restaurants, die aus Ehrenfeld herüberschwappen.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit einem durchschnittlichen Kaufpreis von ca. 3.928 €/m² liegt Bickendorf rund 1.150 € unter dem Ehrenfelder Niveau — bei identischer Stadtbahn-Anbindung. Die denkmalgeschützte Rosenhof-Siedlung ist besonders bei jungen Käufern begehrt, die Altbaucharakter ohne Altbaupreis suchen. Ehrlicher Hinweis: Die Venloer Straße als Hauptachse ist belebt und laut; ruhigere Lagen liegen in den Siedlungsstraßen dahinter.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.96&amp;mlon=6.895#map=13/50.96/6.895" target="_blank" rel="noopener noreferrer"><img src="/img/karten/f6a1e0c661e62147.webp" width="960" height="540" alt="Karte von Köln-Bickendorf" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50827 · Bezirk 4 (Ehrenfeld), Stadtteil 403</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Bickendorf liegt nordwestlich von Ehrenfeld im Bezirk Ehrenfeld — PLZ 50827 — und trägt eine unverwechselbare bauhistorische Signatur: die Rosenhof-Siedlung („Bickendorf II“), ab 1923 von Caspar Maria Grod und Wilhelm Riphahn im Stil der Neuen Sachlichkeit errichtet. Die Siedlung rund um den Akazienweg und die Kirche St. Dreikönigen entstand als geschlossenes Wohnprojekt für Arbeiterfamilien und steht seit 1996 als Ensemble unter Denkmalschutz. Ergänzt wird sie von der älteren GAG-Siedlung „Bickendorf I“ (ab 1915, Motto „Lich, Luff un Bäumcher“) mit ihren Einfamilienhäusern. Einheitliche Fassaden, Innenhöfe und begrünte Hintergärten verleihen dem Viertel einen eigenen, soliden Charakter — weit entfernt vom anonymen Plattenbau.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Gemeinschaftsgrundschule Erlenweg versorgt den Stadtteil mit Grundschulplätzen; das nächste Gymnasium liegt in Ehrenfeld oder Neuehrenfeld, beides mit Stadtbahn erreichbar. Die Linien 3 und 4 auf der Venloer Straße binden Bickendorf direkt an die Kölner Innenstadt an; Dom/Hauptbahnhof werden von den Linien 5, 16 und 18 bedient, dorthin ist ein Umstieg nötig (ca. 15–20 Min.). Die Busse 139, 140, 141 und 143 ergänzen die Feinerschließung. Nahversorgung ist gut: REWE und Aldi auf der Venloer Straße, Bäckereien, Kioske und zunehmend Cafés und Restaurants, die aus Ehrenfeld herüberschwappen.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit einem durchschnittlichen Kaufpreis von ca. 3.928 €/m² liegt Bickendorf rund 1.150 € unter dem Ehrenfelder Niveau — bei identischer Stadtbahn-Anbindung. Die denkmalgeschützte Rosenhof-Siedlung ist besonders bei jungen Käufern begehrt, die Altbaucharakter ohne Altbaupreis suchen. Ehrlicher Hinweis: Die Venloer Straße als Hauptachse ist belebt und laut; ruhigere Lagen liegen in den Siedlungsstraßen dahinter.</p>
         </div>
       </div>
       <div class="market-grid">

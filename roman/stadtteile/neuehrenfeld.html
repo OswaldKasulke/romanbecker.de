@@ -230,17 +230,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Neuehrenfeld – aufstrebend, Veedel, authentisch</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Neuehrenfeld ist ein kompakter Stadtteil von nur 2,54 km² zwischen Ehrenfeld und Nippes. Rund 24.200 Einwohner leben hier — überwiegend in Mehrfamilienhäusern aus der Gründerzeit und der Nachkriegszeit. Das Durchschnittsalter von 42,2 Jahren zeigt die junge, urbane Bewohnerschaft. Der Takuplatz mit seiner stillgelegten Straßenbahn-Wendeschleife und altem Baumbestand ist ein beliebter Treffpunkt — hier wird Pétanque gespielt.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Subbelrather Straße ist die Hauptachse mit wachsender Gastroszene, Cafés und Nahversorgung. Der Blücherpark — einer der schönsten Parks im Kölner Norden — grenzt direkt an. Neuehrenfeld profitiert vom Ehrenfeld-Spillover: Die Kreativszene breitet sich aus, die Nachfrage steigt, die Preise ziehen nach — aber noch auf moderaterem Niveau als im Nachbar-Veedel.</p>
-          <p class="text-muted leading-relaxed">Der Immobilienmarkt bietet ein attraktives Preis-Leistungs-Verhältnis: ETW bei ca. 4.386 €/m² — rund 900 € weniger als in Ehrenfeld. Altbauten mit Stuck und hohen Decken sind die typischen Objekte. Ich habe hier bereits eine moderne ETW für 270.000 € vermittelt. Für Käufer, die den Ehrenfeld-Spirit wollen, aber nicht den Ehrenfeld-Preis zahlen möchten, ist Neuehrenfeld die kluge Wahl.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.955&amp;mlon=6.925#map=13/50.955/6.925" target="_blank" rel="noopener noreferrer"><img src="/img/karten/d4842f242074250e.webp" width="960" height="540" alt="Karte von Köln-Neuehrenfeld" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50823, 50825, 50827 · Bezirk 4 (Ehrenfeld), Stadtteil 402</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Neuehrenfeld ist ein kompakter Stadtteil von nur 2,54 km² zwischen Ehrenfeld und Nippes. Rund 24.200 Einwohner leben hier — überwiegend in Mehrfamilienhäusern aus der Gründerzeit und der Nachkriegszeit. Das Durchschnittsalter von 42,2 Jahren zeigt die junge, urbane Bewohnerschaft. Der Takuplatz mit seiner stillgelegten Straßenbahn-Wendeschleife und altem Baumbestand ist ein beliebter Treffpunkt — hier wird Pétanque gespielt.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Subbelrather Straße ist die Hauptachse mit wachsender Gastroszene, Cafés und Nahversorgung. Der Blücherpark — einer der schönsten Parks im Kölner Norden — grenzt direkt an. Neuehrenfeld profitiert vom Ehrenfeld-Spillover: Die Kreativszene breitet sich aus, die Nachfrage steigt, die Preise ziehen nach — aber noch auf moderaterem Niveau als im Nachbar-Veedel.</p>
+          <p class="text-muted leading-relaxed">Der Immobilienmarkt bietet ein attraktives Preis-Leistungs-Verhältnis: ETW bei ca. 4.386 €/m² — rund 900 € weniger als in Ehrenfeld. Altbauten mit Stuck und hohen Decken sind die typischen Objekte. Ich habe hier bereits eine moderne ETW für 270.000 € vermittelt. Für Käufer, die den Ehrenfeld-Spirit wollen, aber nicht den Ehrenfeld-Preis zahlen möchten, ist Neuehrenfeld die kluge Wahl.</p>
         </div>
       </div>
       <div class="market-grid">

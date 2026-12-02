@@ -230,17 +230,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Ensen – aufstrebend, Rhein-Nähe, Wandel</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Ensen liegt am rechten Rheinufer im südlichen Porzer Bezirk, begrenzt von Westhoven im Westen, dem Gewerbegebiet Gremberghoven im Nordosten, Porz im Südosten und dem Rhein im Süden. Ein besonderer Freizeit-Anker ist die Enser Kaule — ein ehemaliger Baggersee, der sich zum beliebten Naherholungsgebiet für Schwimmer, Angler und Spaziergänger entwickelt hat. Neben älteren Einfamilienhaussiedlungen entstehen auf Konversionsflächen ehemaliger Industriebetriebe zunehmend Neubauprojekte.</p>
-          <p class="text-muted leading-relaxed mb-6">Ensen ist über die Stadtbahnlinie 7 mit den Haltestellen Ensen Gilgaustraße und Ensen Kloster an das Kölner ÖPNV-Netz angebunden; der Hauptbahnhof ist in rund 20 Minuten erreichbar. Der direkte Zugang zum rechtsrheinischen Rheinuferweg ist einer der wesentlichen Lagevorteile — per Rad gelangt man in wenigen Minuten nach Porz oder flussaufwärts nach Poll. Die GGS Ensen deckt die Grundschulversorgung im Stadtteil ab.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit Kaufpreisen von rund 3.385 €/m² für Eigentumswohnungen bietet Ensen Potenzial für Käufer, die früh in aufwertende Lagen einsteigen möchten. Die Kombination aus Rheinlage, Enser Kaule als Naherholungsfläche und verfügbaren Konversionsflächen für Neubau ist ein Alleinstellungsmerkmal im Bezirk. Ensen spricht sowohl Familien als auch Kapitalanleger an, die auf Wertsteigerung mittelfristig setzen.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.905&amp;mlon=7.03#map=13/50.905/7.03" target="_blank" rel="noopener noreferrer"><img src="/img/karten/949acb509a4c8015.webp" width="960" height="540" alt="Karte von Köln-Ensen" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51149 · Bezirk 7 (Porz), Stadtteil 703</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Ensen liegt am rechten Rheinufer im südlichen Porzer Bezirk, begrenzt von Westhoven im Westen, dem Gewerbegebiet Gremberghoven im Nordosten, Porz im Südosten und dem Rhein im Süden. Ein besonderer Freizeit-Anker ist die Enser Kaule — ein ehemaliger Baggersee, der sich zum beliebten Naherholungsgebiet für Schwimmer, Angler und Spaziergänger entwickelt hat. Neben älteren Einfamilienhaussiedlungen entstehen auf Konversionsflächen ehemaliger Industriebetriebe zunehmend Neubauprojekte.</p>
+          <p class="text-muted leading-relaxed mb-6">Ensen ist über die Stadtbahnlinie 7 mit den Haltestellen Ensen Gilgaustraße und Ensen Kloster an das Kölner ÖPNV-Netz angebunden; der Hauptbahnhof ist in rund 20 Minuten erreichbar. Der direkte Zugang zum rechtsrheinischen Rheinuferweg ist einer der wesentlichen Lagevorteile — per Rad gelangt man in wenigen Minuten nach Porz oder flussaufwärts nach Poll. Die GGS Ensen deckt die Grundschulversorgung im Stadtteil ab.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit Kaufpreisen von rund 3.385 €/m² für Eigentumswohnungen bietet Ensen Potenzial für Käufer, die früh in aufwertende Lagen einsteigen möchten. Die Kombination aus Rheinlage, Enser Kaule als Naherholungsfläche und verfügbaren Konversionsflächen für Neubau ist ein Alleinstellungsmerkmal im Bezirk. Ensen spricht sowohl Familien als auch Kapitalanleger an, die auf Wertsteigerung mittelfristig setzen.</p>
         </div>
       </div>
       <div class="market-grid">

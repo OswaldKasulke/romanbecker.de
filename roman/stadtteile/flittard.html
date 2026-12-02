@@ -251,17 +251,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Flittard – Rhein, Bayer-Nähe, dörflich</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Flittard (PLZ 51061) liegt am rechten Rheinufer im äußersten Norden des Bezirks Mülheim — der historische Dorfkern mit der Pfarrkirche St. Hubertus und alten Hofgebäuden ist von der modernen Industriekulisse des benachbarten Bayer-Werks Leverkusen umgeben. Die Flittarder Rheinaue (Naturschutzgebiet, 180 ha) und der Japanische Garten auf dem Bayer-Gelände sind die landschaftlichen Highlights.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit den Buslinien 151, 152 und 156 ist Flittard an den ÖPNV angebunden; die A1/A3 in der Nähe macht den Stadtteil für Pendler nach Leverkusen oder ins Bergische attraktiv. Die GGS Am Feldrain ist die einzige Grundschule im Stadtteil; für weiterführende Schulen ist Stammheim oder Mülheim die nächste Anlaufstelle. Die tägliche Versorgung ist mit Aldi und EDEKA gesichert.</p>
-          <p class="text-muted leading-relaxed mb-6">Flittard bietet die günstigsten Immobilienpreise im Bezirk Mülheim — Eigentumswohnungen um 3.600 bis 3.800 Euro/m² und Einfamilienhäuser mit Garten zu Preisen, die in anderen Kölner Rheinlagen kaum zu finden wären. Die Nähe zum Bayer-Werk ist je nach Perspektive Komfort-Argument (Arbeitgeber) oder Abschreckungsfaktor.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.995&amp;mlon=7.005#map=13/50.995/7.005" target="_blank" rel="noopener noreferrer"><img src="/img/karten/26268232a1034e4f.webp" width="960" height="540" alt="Karte von Köln-Flittard" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51061 · Bezirk 9 (Mülheim), Stadtteil 909</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Flittard (PLZ 51061) liegt am rechten Rheinufer im äußersten Norden des Bezirks Mülheim — der historische Dorfkern mit der Pfarrkirche St. Hubertus und alten Hofgebäuden ist von der modernen Industriekulisse des benachbarten Bayer-Werks Leverkusen umgeben. Die Flittarder Rheinaue (Naturschutzgebiet, 180 ha) und der Japanische Garten auf dem Bayer-Gelände sind die landschaftlichen Highlights.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit den Buslinien 151, 152 und 156 ist Flittard an den ÖPNV angebunden; die A1/A3 in der Nähe macht den Stadtteil für Pendler nach Leverkusen oder ins Bergische attraktiv. Die GGS Am Feldrain ist die einzige Grundschule im Stadtteil; für weiterführende Schulen ist Stammheim oder Mülheim die nächste Anlaufstelle. Die tägliche Versorgung ist mit Aldi und EDEKA gesichert.</p>
+          <p class="text-muted leading-relaxed mb-6">Flittard bietet die günstigsten Immobilienpreise im Bezirk Mülheim — Eigentumswohnungen um 3.600 bis 3.800 Euro/m² und Einfamilienhäuser mit Garten zu Preisen, die in anderen Kölner Rheinlagen kaum zu finden wären. Die Nähe zum Bayer-Werk ist je nach Perspektive Komfort-Argument (Arbeitgeber) oder Abschreckungsfaktor.</p>
         </div>
       </div>
       <div class="market-grid">

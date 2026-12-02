@@ -210,8 +210,20 @@
     <div class="container">
       <span class="section-label">Stadtprofil</span>
       <h2>Erftstadt – Historisches Flair und Natur im Rhein-Erft-Kreis</h2>
-      <div class="grid-2 mb-12">
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
+          <div class="map-container">
+            <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.8121&amp;mlon=6.7731#map=12/50.8121/6.7731" target="_blank" rel="noopener noreferrer"><img src="/img/karten/ab3449c51f420959.webp" width="960" height="540" alt="Karte von Erftstadt" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
+          </div>
+          <p class="map-caption">PLZ: 50374 · Rhein-Erft-Kreis · 14 Ortsteile</p>
+        </div>
+        <div class="profile-flow__text">
           <p class="text-muted leading-relaxed mb-6">Erftstadt entstand 1969 durch den Zusammenschluss mehrerer ehemals eigenständiger Gemeinden und ist heute eine flächenreiche Stadt im südlichen Rhein-Erft-Kreis. Das Stadtbild wird von der Vielfalt der 14 Ortsteile geprägt, die teils eigene historische Identitäten bewahrt haben. Am beeindruckendsten ist Lechenich mit seiner vollständig erhaltenen, von einem Wassergraben umgebenen Burg aus dem 13. Jahrhundert sowie dem romanischen Ortskern, der zu den besterhaltenen im Rheinland zählt. Liblar, der bevölkerungsreichste Ortsteil, bietet mit dem direkten S-Bahn-Halt die beste ÖPNV-Anbindung an Köln.
 
 Der Erft-Radweg verbindet die Ortsteile untereinander und schafft attraktive Naherholungsangebote direkt vor der Haustür. Das Stadtgebiet Erftstadt profitiert von seiner Lage zwischen der Kölner Bucht im Norden und der vorgebirglichen Hügellandschaft im Süden — Wanderer und Radfahrer finden hier ausgedehnte Möglichkeiten. Familien schätzen das solide Schulangebot mit Grundschulen, Realschulen und dem Gymnasium, sowie die ruhige, sichere Wohnatmosphäre in den einzelnen Ortsteilen.
@@ -219,12 +231,6 @@ Der Erft-Radweg verbindet die Ortsteile untereinander und schafft attraktive Nah
 Der Immobilienmarkt in Erftstadt bietet noch vergleichsweise günstige Einstiegspreise. Besonders gefragt sind Einfamilienhäuser in den bahnnahen Lagen Liblar und Lechenich sowie ältere Bauernhöfe und Hofanlagen in den Außenlagen, die zunehmend als Wohnimmobilien umgenutzt werden. Was Kaufinteressenten wissen sollten: Außerhalb von Liblar ist die ÖPNV-Anbindung sehr schwach — wer kein Auto hat, ist in Erftstadt eingeschränkt. Dafür bieten die ruhigen Lagen und der vergleichsweise niedrige Kaufpreis einen echten Mehrwert für Familien mit eigenem PKW.</p>
           <h3>Historische Lagen &amp; Familienimmobilien</h3>
           <p class="text-muted leading-relaxed"><strong>Aktiv in Erftstadt:</strong> Einfamilienhäuser · Reihenhäuser · Eigentumswohnungen</p>
-        </div>
-        <div>
-          <div class="map-container">
-            <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.8121&amp;mlon=6.7731#map=12/50.8121/6.7731" target="_blank" rel="noopener noreferrer"><img src="/img/karten/ab3449c51f420959.webp" width="960" height="540" alt="Karte von Erftstadt" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
-          </div>
-          <p class="map-caption">PLZ: 50374 · Rhein-Erft-Kreis · 14 Ortsteile</p>
         </div>
       </div>
       <div class="market-grid">

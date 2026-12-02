@@ -244,17 +244,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Zündorf – historisch, Groov, Rhein</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Zündorf ist das Schmuckstück des Porzer Bezirks — ein historisches Fischerdorf am Rhein mit dem Weißen Turm als Wahrzeichen, Fachwerkhäusern im Ortskern und der Groov als Alleinstellungsmerkmal: eine Rhein-Halbinsel mit Uferbereich und sommerlichem Flair. Der historische Ortskern rund um die Zündorfer Hauptstraße bewahrt seinen Charakter mit kleinen Restaurants, Eisdielen und dem Wochenmarkt.</p>
-          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinie 7 (Haltestelle Zündorf) verbindet den Stadtteil direkt mit Heumarkt und Neumarkt; zum Hauptbahnhof ist ein Umstieg erforderlich. Die Buslinie 117 erschließt die Verbindung nach Langel und Porz. Zwei Grundschulen (Schmittgasse, Irisweg) und das Schulzentrum an der Heerstraße mit Wilhelm-Busch-Realschule, Johann-Amos-Comenius-Hauptschule und dem Lessing-Gymnasium sichern kurze Schulwege für alle Altersstufen im Stadtteil. REWE und ein ausgebauter Nahversorgungsbereich im Ortskern machen Zündorf zum autonomen Wohnstandort im Porzer Süden.</p>
-          <p class="text-muted leading-relaxed mb-6">Freistehende Häuser liegen bei rund 4.531 €/m², Doppelhaushälften bei 4.013 €/m² und Reihenmittelhäuser bei 3.157 €/m². Der historische Ortskern und die Rheinlage tragen das Niveau: Der historische Ortskern, die Groov-Halbinsel und die Straßenbahnanbindung machen Zündorf zur einzigen echten Premiumlage im rechtsrheinischen Süden Kölns. Objekte mit Rheinblick oder Groov-Nähe werden selten angeboten und erzielen Preise deutlich über dem Stadtteilmittel. Für Käufer, die das beste rechtsrheinische Angebot im Bezirk suchen, führt wenig an Zündorf vorbei.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.865&amp;mlon=7.07#map=13/50.865/7.07" target="_blank" rel="noopener noreferrer"><img src="/img/karten/8d2bd47478a497dc.webp" width="960" height="540" alt="Karte von Köln-Zündorf" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51143 · Bezirk 7 (Porz), Stadtteil 714</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Zündorf ist das Schmuckstück des Porzer Bezirks — ein historisches Fischerdorf am Rhein mit dem Weißen Turm als Wahrzeichen, Fachwerkhäusern im Ortskern und der Groov als Alleinstellungsmerkmal: eine Rhein-Halbinsel mit Uferbereich und sommerlichem Flair. Der historische Ortskern rund um die Zündorfer Hauptstraße bewahrt seinen Charakter mit kleinen Restaurants, Eisdielen und dem Wochenmarkt.</p>
+          <p class="text-muted leading-relaxed mb-6">Die Stadtbahnlinie 7 (Haltestelle Zündorf) verbindet den Stadtteil direkt mit Heumarkt und Neumarkt; zum Hauptbahnhof ist ein Umstieg erforderlich. Die Buslinie 117 erschließt die Verbindung nach Langel und Porz. Zwei Grundschulen (Schmittgasse, Irisweg) und das Schulzentrum an der Heerstraße mit Wilhelm-Busch-Realschule, Johann-Amos-Comenius-Hauptschule und dem Lessing-Gymnasium sichern kurze Schulwege für alle Altersstufen im Stadtteil. REWE und ein ausgebauter Nahversorgungsbereich im Ortskern machen Zündorf zum autonomen Wohnstandort im Porzer Süden.</p>
+          <p class="text-muted leading-relaxed mb-6">Freistehende Häuser liegen bei rund 4.531 €/m², Doppelhaushälften bei 4.013 €/m² und Reihenmittelhäuser bei 3.157 €/m². Der historische Ortskern und die Rheinlage tragen das Niveau: Der historische Ortskern, die Groov-Halbinsel und die Straßenbahnanbindung machen Zündorf zur einzigen echten Premiumlage im rechtsrheinischen Süden Kölns. Objekte mit Rheinblick oder Groov-Nähe werden selten angeboten und erzielen Preise deutlich über dem Stadtteilmittel. Für Käufer, die das beste rechtsrheinische Angebot im Bezirk suchen, führt wenig an Zündorf vorbei.</p>
         </div>
       </div>
       <div class="market-grid">

@@ -244,17 +244,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Seeberg – Neubau, aufstrebend, günstig</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Seeberg liegt zwischen Chorweiler im Norden, Blumenberg im Westen und Heimersdorf im Süden. Der Stadtteil entstand hauptsächlich als Trabantensiedlung in den 1970er Jahren und ist von Mehrfamilienhäusern und Reihenhauszeilen geprägt. Städtebauliche Sanierungsmaßnahmen haben das Wohnumfeld in den letzten Jahren verbessert.</p>
-          <p class="text-muted leading-relaxed mb-6">GGS Seeberg und Kita sind direkt im Stadtteil; das Gymnasium Chorweiler liegt in unmittelbarer Nachbarschaft. Das Chorweiler Einkaufszentrum — eines der größten im Kölner Norden — ist in der Nähe. Die S-Bahn-Station Köln-Chorweiler (S11) ist fußläufig oder per Bus 121 erreichbar; Fahrtzeit zum Hauptbahnhof ca. 15 Minuten.</p>
-          <p class="text-muted leading-relaxed mb-6">Mit 2.626 €/m² ist Seeberg neben dem Chorweiler-Kern die günstigste S-Bahn-Lage im gesamten Kölner Norden. Der Aufwärtstrend ist klar — Sanierungsprogramme schaffen Vertrauen. Für Eigennutzer mit Pendlerprofil und für Kapitalanleger, die auf günstigem Niveau in Kölns Norden einsteigen wollen, ist Seeberg aktuell attraktiv.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=51.01&amp;mlon=6.91#map=13/51.01/6.91" target="_blank" rel="noopener noreferrer"><img src="/img/karten/bb212ae6a4b1f271.webp" width="960" height="540" alt="Karte von Köln-Seeberg" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 50769 · Bezirk 6 (Chorweiler), Stadtteil 603</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Seeberg liegt zwischen Chorweiler im Norden, Blumenberg im Westen und Heimersdorf im Süden. Der Stadtteil entstand hauptsächlich als Trabantensiedlung in den 1970er Jahren und ist von Mehrfamilienhäusern und Reihenhauszeilen geprägt. Städtebauliche Sanierungsmaßnahmen haben das Wohnumfeld in den letzten Jahren verbessert.</p>
+          <p class="text-muted leading-relaxed mb-6">GGS Seeberg und Kita sind direkt im Stadtteil; das Gymnasium Chorweiler liegt in unmittelbarer Nachbarschaft. Das Chorweiler Einkaufszentrum — eines der größten im Kölner Norden — ist in der Nähe. Die S-Bahn-Station Köln-Chorweiler (S11) ist fußläufig oder per Bus 121 erreichbar; Fahrtzeit zum Hauptbahnhof ca. 15 Minuten.</p>
+          <p class="text-muted leading-relaxed mb-6">Mit 2.626 €/m² ist Seeberg neben dem Chorweiler-Kern die günstigste S-Bahn-Lage im gesamten Kölner Norden. Der Aufwärtstrend ist klar — Sanierungsprogramme schaffen Vertrauen. Für Eigennutzer mit Pendlerprofil und für Kapitalanleger, die auf günstigem Niveau in Kölns Norden einsteigen wollen, ist Seeberg aktuell attraktiv.</p>
         </div>
       </div>
       <div class="market-grid">

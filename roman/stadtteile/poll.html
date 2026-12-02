@@ -244,17 +244,23 @@
     <div class="container">
       <span class="section-label">Stadtteil-Profil</span>
       <h2>Köln-Poll – Rheinblick, Poller Wiesen, Fischerdorf</h2>
-      <div class="grid-2 mb-12">
-        <div>
-          <p class="text-muted leading-relaxed mb-6">Poll ist das Dorf am Rhein mitten in Köln — ein ehemaliges Fischerdorf, das 1888 zusammen mit Deutz eingemeindet wurde und bis heute seinen eigenständigen Charakter bewahrt hat. Die Poller Wiesen sind eine der größten innerstädtischen Grünflächen Kölns: Auf rund 24 Hektar erstrecken sich Wiesen, Fußballfelder und Grillplätze direkt am Rheinufer — mit einem Panoramablick auf Dom, Altstadt und Rheinauhafen, der seinesgleichen sucht. Im Sommer verwandeln sich die Poller Wiesen in Kölns größtes Open-Air-Wohnzimmer: Hier picknicken Familien, joggen Läufer und finden regelmäßig Zirkusveranstaltungen und Großevents statt.</p>
-          <p class="text-muted leading-relaxed mb-6">Der historische Ortskern rund um die Poller Hauptstraße und die Salmstraße bewahrt den Charme des ehemaligen Fischerdorfs: Schmale Gassen, niedrige Fachwerkhäuser und das Poller Fischerhaus — ein traditionsreiches Restaurant mit 170 Biergarten-Plätzen direkt am Rheinufer, das seit über 120 Jahren Gäste bewirtet. Das Alt Poller Wirtshaus und lokale Gastronomie ergänzen das dörfliche Angebot. Die GGS Poller Hauptstraße (Gemeinschaftsgrundschule, ca. 272 OGS-Kinder) und die KGS Janusz-Korczak-Schule decken die Grundschulversorgung ab, die Kath. Kita St. Joseph (85 Kinder) und das SKM-Familienzentrum Poll bieten Betreuung ab 0,5 Jahren.</p>
-          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Poll profitiert von der einzigartigen Rheinlage bei gleichzeitig moderaten Preisen: Mit ca. 3.576 €/m² für Eigentumswohnungen (Stand 2025) liegt Poll deutlich unter vergleichbaren linksrheinischen Rheinlagen wie <a href="bayenthal.html" style="color:inherit;">Bayenthal</a> oder <a href="marienburg.html" style="color:inherit;">Marienburg</a>. Die Stadtbahn 7 verbindet Poll über die Südbrücke mit der Südstadt und dem Heumarkt, die Südbrücke selbst ist ein beliebter Fuß- und Radweg in die Altstadt-Süd. Rund 11.340 Einwohner leben auf 5,17 km² — kompakt genug für Veedel-Gefühl, groß genug für Infrastruktur.</p>
-        </div>
-        <div>
+      <style>
+.profile-flow { display:flex; flex-direction:column; gap: var(--space-6,1.5rem); }
+.profile-flow__map { order:2; }
+@media (min-width: 768px){ .profile-flow { display:block; } .profile-flow::after { content:""; display:table; clear:both; } .profile-flow__map { float:right; width:calc(50% - var(--space-3,.75rem)); margin:0 0 var(--space-4,1rem) var(--space-6,1.5rem); } }
+.profile-flow > .profile-flow__text > :last-child { margin-bottom:0; }
+      </style>
+      <div class="profile-flow mb-12">
+        <div class="profile-flow__map">
           <div class="map-container">
             <a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.92&amp;mlon=6.99#map=13/50.92/6.99" target="_blank" rel="noopener noreferrer"><img src="/img/karten/95c49448597ac93a.webp" width="960" height="540" alt="Karte von Köln-Poll" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a>
           </div>
           <p class="map-caption">PLZ: 51105 · Bezirk 7 (Porz), Stadtteil 701</p>
+        </div>
+        <div class="profile-flow__text">
+          <p class="text-muted leading-relaxed mb-6">Poll ist das Dorf am Rhein mitten in Köln — ein ehemaliges Fischerdorf, das 1888 zusammen mit Deutz eingemeindet wurde und bis heute seinen eigenständigen Charakter bewahrt hat. Die Poller Wiesen sind eine der größten innerstädtischen Grünflächen Kölns: Auf rund 24 Hektar erstrecken sich Wiesen, Fußballfelder und Grillplätze direkt am Rheinufer — mit einem Panoramablick auf Dom, Altstadt und Rheinauhafen, der seinesgleichen sucht. Im Sommer verwandeln sich die Poller Wiesen in Kölns größtes Open-Air-Wohnzimmer: Hier picknicken Familien, joggen Läufer und finden regelmäßig Zirkusveranstaltungen und Großevents statt.</p>
+          <p class="text-muted leading-relaxed mb-6">Der historische Ortskern rund um die Poller Hauptstraße und die Salmstraße bewahrt den Charme des ehemaligen Fischerdorfs: Schmale Gassen, niedrige Fachwerkhäuser und das Poller Fischerhaus — ein traditionsreiches Restaurant mit 170 Biergarten-Plätzen direkt am Rheinufer, das seit über 120 Jahren Gäste bewirtet. Das Alt Poller Wirtshaus und lokale Gastronomie ergänzen das dörfliche Angebot. Die GGS Poller Hauptstraße (Gemeinschaftsgrundschule, ca. 272 OGS-Kinder) und die KGS Janusz-Korczak-Schule decken die Grundschulversorgung ab, die Kath. Kita St. Joseph (85 Kinder) und das SKM-Familienzentrum Poll bieten Betreuung ab 0,5 Jahren.</p>
+          <p class="text-muted leading-relaxed mb-6">Der Immobilienmarkt in Poll profitiert von der einzigartigen Rheinlage bei gleichzeitig moderaten Preisen: Mit ca. 3.576 €/m² für Eigentumswohnungen (Stand 2025) liegt Poll deutlich unter vergleichbaren linksrheinischen Rheinlagen wie <a href="bayenthal.html" style="color:inherit;">Bayenthal</a> oder <a href="marienburg.html" style="color:inherit;">Marienburg</a>. Die Stadtbahn 7 verbindet Poll über die Südbrücke mit der Südstadt und dem Heumarkt, die Südbrücke selbst ist ein beliebter Fuß- und Radweg in die Altstadt-Süd. Rund 11.340 Einwohner leben auf 5,17 km² — kompakt genug für Veedel-Gefühl, groß genug für Infrastruktur.</p>
         </div>
       </div>
       <div class="market-grid">
