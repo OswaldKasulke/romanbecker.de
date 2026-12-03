@@ -71,3 +71,18 @@ for f in glob.glob(os.path.join(ROOT, "roman/**/*.html"), recursive=True):
         open(f, "w", encoding="utf-8").write(t2)
         geaendert += 1
 print(f"{len(karten)} Karten, Wertung {d['rating']} bei {d.get('count')} Rezensionen, Footer in {geaendert} Dateien angepasst")
+
+# Abzeichen "5,0 ★ · 42 Google-Bewertungen" (Hero/Vertrauenszeile) auf allen Seiten.
+abz = 0
+for f in glob.glob(os.path.join(ROOT, "roman/**/*.html"), recursive=True):
+    t = open(f, encoding="utf-8").read()
+    if "/en/" in f:
+        t2 = re.sub(r'\d\.\d (★|&#9733;) (on Google|· \d+ Google reviews)',
+                    lambda m: f'{d["rating"].replace(",", ".")} {m.group(1)} · {d["count"]} Google reviews', t)
+    else:
+        t2 = re.sub(r'\d,\d (★|&#9733;) (auf Google|· \d+ Google-Bewertungen|bei \d+ Google-Bewertungen)',
+                    lambda m: f'{d["rating"]} {m.group(1)} ' + (f'bei {d["count"]} Google-Bewertungen' if m.group(2).startswith("bei") else f'· {d["count"]} Google-Bewertungen'), t)
+    if t2 != t:
+        open(f, "w", encoding="utf-8").write(t2)
+        abz += 1
+print(f"Abzeichen in {abz} Dateien angepasst")
