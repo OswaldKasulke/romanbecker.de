@@ -86,3 +86,14 @@ for f in glob.glob(os.path.join(ROOT, "roman/**/*.html"), recursive=True):
         open(f, "w", encoding="utf-8").write(t2)
         abz += 1
 print(f"Abzeichen in {abz} Dateien angepasst")
+
+# Footer-Kasten aller Seiten: "5,0 ★★★★★ 42 Google-Bewertungen".
+fu = 0
+for f in glob.glob(os.path.join(ROOT, "roman/**/*.html"), recursive=True):
+    t = open(f, encoding="utf-8").read()
+    label = f'{d["count"]} Google reviews' if "/en/" in f else f'{d["count"]} Google-Bewertungen'
+    t2 = re.sub(r'(class="rb-footer__stars">★★★★★</span><span>)[^<]*(</span>)', rf"\g<1>{label}\g<2>", t)
+    if t2 != t:
+        open(f, "w", encoding="utf-8").write(t2)
+        fu += 1
+print(f"Footer-Anzahl in {fu} Dateien angepasst")
