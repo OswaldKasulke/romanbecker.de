@@ -91,7 +91,7 @@ print(f"Abzeichen in {abz} Dateien angepasst")
 fu = 0
 for f in glob.glob(os.path.join(ROOT, "roman/**/*.html"), recursive=True):
     t = open(f, encoding="utf-8").read()
-    label = f'{d["count"]} Google reviews' if "/en/" in f else f'{d["count"]} Google-Bewertungen'
+    label = f'{d["count"]} Google reviews' if "/en/" in f else f'{d["count"]} Google&#8209;Bewertungen'
     t2 = re.sub(r'(class="rb-footer__stars">★★★★★</span><span>)[^<]*(</span>)', rf"\g<1>{label}\g<2>", t)
     if t2 != t:
         open(f, "w", encoding="utf-8").write(t2)
