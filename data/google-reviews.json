@@ -3,8 +3,8 @@
   "profile_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
   "place_id": "ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
   "rating": "5,0",
-  "count": 44,
-  "checked_at": "2026-12-03",
+  "count": 45,
+  "checked_at": "2026-12-07",
   "reviews": [
     {
       "id": "",
@@ -23,6 +23,15 @@
       "source_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
       "verified_at": "2026-12-03",
       "published": "2026-12-03"
+    },
+    {
+      "id": "places/ChIJ1UyDnGMlv0cRMVr3pf0D9KE/reviews/Ci9DQUlRQUNvZENodHljRjlvT25sdlp6Rm5ZbXh6Y21weVRIWnhSbWcxYzBsZlRYYxAB",
+      "author": "Knut Haake",
+      "stars": 5,
+      "text": "Herr Becker gehört zu einem der besten Makler hinsichtlich Beratung, Offenheit in allen Belangen, vertrauenswürdigkeit und Sach- und Fachkunde. Ich kann dies aus Jahren ab Erfahrung sagen und leider habe ich ihn erst 2026 kennengerlernt. Ich berufe mich da sowohl auf die Verkäuferseite als auch eine Käuferseite. Vor allem unterscheided er sich durch präziese Antworten auf Fragen,eine perfekte Arbeitsorganisation inkl Reporting für Verkäufer, wS bislang niemand so liefert wie er und Vertrauenswürdigkeit. Hier ist jeder Kunde gebettet. Könnte auch sechs Sterne geben. Von Herzen für einen tollen Menschen.",
+      "source_url": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25sdlp6Rm5ZbXh6Y21weVRIWnhSbWcxYzBsZlRYYxAB!2m1!1s0x47bf25639c834cd5:0xa1f403fda5f75a31",
+      "verified_at": "2026-12-03",
+      "published": "2026-12-01"
     },
     {
       "id": "places/ChIJ1UyDnGMlv0cRMVr3pf0D9KE/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xwbVVIUklRa1ZIVW5WRVUwWkNlblZCUTBsVE5YYxAB",
@@ -166,15 +175,6 @@
       "text": "Selten war ein Makler so fachkundig, und selten wurde ein derart tiefgehendes Wissen über die zukünftigen baulichen Maßnahmen vermittelt. Sehr zu empfehlen.",
       "source_url": "",
       "verified_at": "2026-09-28",
-      "published": ""
-    },
-    {
-      "id": "",
-      "author": "Knut Haake",
-      "stars": 5,
-      "text": "Herr Becker gehört zu einem der besten Makler hinsichtlich Beratung, Offenheit in allen Belangen, vertrauenswürdigkeit und Sach- und Fachkunde. Ich kann dies aus Jahren ab Erfahrung sagen und leider habe ich ihn erst 2026 kennengerlernt. Ich berufe mich da sowohl auf die Verkäuferseite als auch eine Käuferseite. Vor allem unterscheided er sich durch präziese Antworten auf Fragen,eine perfekte Arbeitsorganisation inkl Reporting für Verkäufer, wS bislang niemand so liefert wie er und Vertrauenswürdigkeit. Hier ist jeder Kunde gebettet. Könnte auch sechs Sterne geben. Von Herzen für einen tollen Menschen.",
-      "source_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
-      "verified_at": "2026-12-03",
       "published": ""
     },
     {
