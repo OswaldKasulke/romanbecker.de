@@ -1107,7 +1107,7 @@ function buildPage(page) {
           <a href="https://romanbecker.de/immobilienbewertung/">Sofort-Immobilienbewertung</a>
           <a href="https://romanbecker.de/#kontakt">Kontakt</a>
         </nav>
-        <a href="tel:+491775156969" class="site-header__cta">+49\xa0177\xa0515\xa069\xa069</a>
+        <a href="tel:+4915168465104" class="site-header__cta">+49\xa0177\xa0515\xa069\xa069</a>
       </div>
     </div>
   </header>
@@ -1152,7 +1152,7 @@ function buildPage(page) {
         <p>Ich berate Sie pers\xf6nlich, unverbindlich und diskret. Als IHK-zertifizierter Immobilienmakler in K\xf6ln stehe ich f\xfcr marktgerechte Bewertung und professionelle Vermarktung.</p>
         <div class="cta-buttons">
           <a href="https://romanbecker.de/immobilienbewertung/" class="btn btn--primary">Kostenlose Immobilienbewertung</a>
-          <a href="tel:+491775156969" class="btn btn--white-outline">+49\xa0177\xa0515\xa069\xa069</a>
+          <a href="tel:+4915168465104" class="btn btn--white-outline">+49\xa0177\xa0515\xa069\xa069</a>
         </div>
       </div>
     </div>
@@ -1203,12 +1203,12 @@ function buildPage(page) {
         <a href="https://romanbecker.de/agb/">AGB &amp; Datenschutz</a>
       </div>
       <p>&copy; 2026 Roman Becker &middot; Immobilienmakler K&ouml;ln &middot; EVERNEST GmbH</p>
-      <p style="margin-top: var(--space-2);">Datenschwester GmbH, Wei&szlig;hausstra&szlig;e 23, 50939 K&ouml;ln-S&uuml;lz &middot; <a href="tel:+491775156969">+49 177 515 69 69</a> &middot; <a href="mailto:rb@datenschwester.de">rb@datenschwester.de</a> &middot; <a href="https://www.instagram.com/roman_becker_immobilien/" target="_blank" rel="noopener">Instagram</a></p>
+      <p style="margin-top: var(--space-2);">Datenschwester GmbH, Wei&szlig;hausstra&szlig;e 23, 50939 K&ouml;ln-S&uuml;lz &middot; <a href="tel:+4915168465104">+49 151 68 46 51 04</a> &middot; <a href="mailto:rb@datenschwester.de">rb@datenschwester.de</a> &middot; <a href="https://www.instagram.com/roman_becker_immobilien/" target="_blank" rel="noopener">Instagram</a></p>
     </div>
   </footer>
 
   <!-- MOBILE CALL BUTTON -->
-  <a href="tel:+491775156969" class="mobile-cta" aria-label="Jetzt anrufen">
+  <a href="tel:+4915168465104" class="mobile-cta" aria-label="Jetzt anrufen">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
       <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 01.15 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.28-1.35a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
     </svg>

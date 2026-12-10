@@ -259,7 +259,7 @@ return `<!DOCTYPE html>
         "@type": "RealEstateAgent",
         "name": "Roman Becker Immobilien",
         "url": "https://romanbecker.de/stadtteile/${d.s}.html",
-        "telephone": "+491775156969",
+        "telephone": "+4915168465104",
         "email": "rb@datenschwester.de",
         "image": "${IMG}",
         "address": {"@type":"PostalAddress","streetAddress":"Weißhausstraße 23","addressLocality":"K\u00f6ln","postalCode":"50939","addressRegion":"NW","addressCountry":"DE"},
@@ -323,7 +323,7 @@ ${faqLD}
           <a href="https://romanbecker.de/#prozess">Verkaufsprozess</a>
           <a href="https://romanbecker.de/#kontakt">Kontakt</a>
         </nav>
-        <a href="tel:+491775156969" class="site-header__cta">+49 177 515 69 69</a>
+        <a href="tel:+4915168465104" class="site-header__cta">+49 151 68 46 51 04</a>
       </div>
     </div>
   </header>
@@ -340,7 +340,7 @@ ${faqLD}
       <p class="hero__subtitle">${d.intro}</p>
       <div class="hero__buttons">
         <a href="https://romanbecker.de/immobilienbewertung/" class="btn btn--primary" title="${ctaTopTitle}">${ctaTopBtn}</a>
-        <a href="tel:+491775156969" class="btn btn--white-outline">+49 177 515 69 69</a>
+        <a href="tel:+4915168465104" class="btn btn--white-outline">+49 151 68 46 51 04</a>
       </div>
       <p class="hero__cta-subline" style="margin-top:var(--space-4);font-size:0.9375rem;color:rgba(255,255,255,0.85);">${ctaSubline}</p>
     </div>
@@ -429,7 +429,7 @@ ${faqH}
         <p>Ob Verkauf, Kauf oder Kapitalanlage \u2014 ich berate Sie pers\u00f6nlich, unverbindlich und diskret. Als Ihr Makler in K\u00f6ln kenne ich den Markt aus erster Hand.</p>
         <div class="cta-buttons">
           <a href="https://romanbecker.de/immobilienbewertung/" class="btn btn--primary" title="${ctaBotTitle}">${ctaBotBtn}</a>
-          <a href="tel:+491775156969" class="btn btn--white-outline">+49 177 515 69 69</a>
+          <a href="tel:+4915168465104" class="btn btn--white-outline">+49 151 68 46 51 04</a>
         </div>
       </div>
     </div>
@@ -455,7 +455,7 @@ ${nbH}
         <a href="https://romanbecker.de/agb/">AGB &amp; Datenschutz</a>
       </div>
       <p>\u00a9 2026 Roman Becker \u00b7 Immobilienmakler K\u00f6ln \u00b7 EVERNEST GmbH</p>
-      <p style="margin-top:var(--space-2);">Datenschwester GmbH, Weißhausstraße 23, 50939 K\u00f6ln-S\u00fclz \u00b7 <a href="tel:+491775156969">+49 177 515 69 69</a> \u00b7 <a href="mailto:rb@datenschwester.de">rb@datenschwester.de</a> \u00b7 <a href="https://www.instagram.com/roman_becker_immobilien/" target="_blank" rel="noopener">Instagram</a></p>
+      <p style="margin-top:var(--space-2);">Datenschwester GmbH, Weißhausstraße 23, 50939 K\u00f6ln-S\u00fclz \u00b7 <a href="tel:+4915168465104">+49 151 68 46 51 04</a> \u00b7 <a href="mailto:rb@datenschwester.de">rb@datenschwester.de</a> \u00b7 <a href="https://www.instagram.com/roman_becker_immobilien/" target="_blank" rel="noopener">Instagram</a></p>
     </div>
   </footer>
 </body>
