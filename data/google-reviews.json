@@ -8,6 +8,15 @@
   "reviews": [
     {
       "id": "",
+      "author": "Jens Diegelmann",
+      "stars": 5,
+      "text": "Sehr kompetenter Makler, ausgesprochen gut vorbereitet, ließ keine Fragen offen. Immer wieder Herr Becker 👍🏻",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
+      "verified_at": "2026-12-12",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "",
       "author": "Stefan Hoppe",
       "stars": 5,
       "text": "Ich kann Herrn Becker absolut weiterempfehlen. Wenn ich wieder eine Immobilie habe, wende ich mich sofort an ihn. Er überzeugt mit Fachkompetenz und einer angenehmen Arbeitsweise. Ich freue mich auf ein baldiges Wiedersehen.",
