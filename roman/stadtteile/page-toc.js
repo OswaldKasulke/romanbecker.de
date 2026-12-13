@@ -247,12 +247,21 @@
       }
     });
 
+    var footer = document.querySelector('footer.footer, footer');
+
     function spy() {
       var pos = window.pageYOffset + 120, idx = 0;
       for (var i = 0; i < items.length; i++) {
         if (items[i].el.offsetTop <= pos) idx = i;
       }
       links.forEach(function (a, i) { a.classList.toggle('is-active', i === idx); });
+      /* Im Footer ausblenden, sonst verdeckt der Knopf dort die Links. */
+      var imFooter = !!footer && footer.getBoundingClientRect().top < 180;
+      nav.style.visibility = imFooter ? 'hidden' : '';
+      if (imFooter && nav.classList.contains('is-open')) {
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
     }
     window.addEventListener('scroll', spy, { passive: true });
     window.addEventListener('resize', spy);
