@@ -144,7 +144,7 @@
           "name": "Was ist meine Eigentumswohnung in Weiden wert?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Im Schnitt waren es 2025 beim Weiterverkauf 251.944 € oder 3.368 €/m². Wohnungen der Baujahre 1941 bis 1990 kamen auf 3.156 €/m², Wohnungen ab 1991 auf 4.432 €/m². Viele Weidener Wohnungen liegen in größeren Wohnanlagen. Dort schauen Käufer und Banken genau auf Hausgeld, Rücklage, beschlossene Sanierungen und die Protokolle der Eigentümerversammlungen. Wer diese Fragen schon im Exposé beantwortet, verhandelt aus der besseren Position."
+            "text": "Im Schnitt waren es 2025 beim Weiterverkauf 251.944 € oder 3.368 €/m². Wohnungen der Baujahre 1941 bis 1990 kamen auf 3.156 €/m², Wohnungen ab 1991 auf 4.432 €/m². Viele Weidener Wohnungen liegen in größeren Wohnanlagen. Dort schauen Käufer und Banken genau auf Hausgeld und Rücklage, beschlossene Sanierungen und die Protokolle der Eigentümerversammlungen. Wer diese Fragen schon im Exposé beantwortet, verhandelt aus der besseren Position."
           }
         },
         {
@@ -232,7 +232,7 @@
           "name": "Warum steht im Preisverlauf ein höherer Wert als in der Tabelle?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Beide Werte stammen vom Gutachterausschuss, messen aber Verschiedenes. Der Preisverlauf zeigt Wohnungen mit 60 bis 100 m² und enthält auch Neubau und umgewandelte Mietwohnungen. Die 3.368 €/m² in der Tabelle gelten für 2025 und nur für den Weiterverkauf, dafür in allen Größen. Aus der Differenz lässt sich also kein Preisrückgang ablesen."
+            "text": "Beide Werte stammen aus dem Grundstücksmarktbericht des Gutachterausschusses, messen aber Verschiedenes. Der Preisverlauf zeigt Wohnungen mit 60 bis 100 m² und enthält auch Neubau und umgewandelte Mietwohnungen. Die 3.368 €/m² in der Tabelle gelten für 2025 und nur für den Weiterverkauf, dafür in allen Größen. Aus der Differenz lässt sich also kein Preisrückgang ablesen."
           }
         },
         {
@@ -330,6 +330,31 @@
   <link rel="stylesheet" href="/fonts/inter.css">
   <link rel="stylesheet" href="shared.css">
 <link rel="preload" href="/footer.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/footer.css"></noscript>
+  <style>
+.ws-scroll { overflow-x:auto; max-width:860px; }
+.ws-scroll .cost-table { margin:0; width:100%; }
+.ws-scroll .cost-table td a { text-decoration:underline; }
+.ws-note { font-size:0.8125rem; color:var(--gray-600); max-width:860px; margin-top:var(--space-3); }
+.ws-text { max-width:720px; line-height:1.75; margin-bottom:var(--space-4); }
+.ws-two { display:grid; gap:var(--space-8); }
+.ws-two > * { min-width:0; }
+.ws-facts { display:grid; gap:var(--space-4) var(--space-8); }
+.ws-facts dt { font-weight:700; margin-bottom:var(--space-1); }
+.ws-facts dd { line-height:1.7; color:var(--gray-600); }
+.ws-sub { padding-left:2rem !important; }
+.ws-faq details { border-bottom:1px solid var(--gray-200); }
+.ws-faq summary { list-style:none; cursor:pointer; padding:var(--space-3) 0; display:flex; justify-content:space-between; align-items:center; gap:var(--space-4); font-weight:600; }
+.ws-faq summary::-webkit-details-marker { display:none; }
+.ws-faq__icon { flex-shrink:0; width:32px; height:32px; border-radius:50%; background:var(--white); display:flex; align-items:center; justify-content:center; transition:transform 0.3s ease; }
+.ws-faq details[open] .ws-faq__icon { background:var(--navy); color:var(--white); transform:rotate(45deg); }
+.ws-faq__answer { padding-bottom:var(--space-6); font-size:0.9375rem; line-height:1.75; color:var(--gray-600); }
+.ws-faq__answer p + p { margin-top:var(--space-3); }
+.ws-faq__links { display:flex; flex-wrap:wrap; gap:var(--space-2) var(--space-6); }
+.ws-faq__answer a { text-decoration:underline; font-weight:600; color:var(--text); }
+@media (min-width:900px) { .ws-faq { display:grid; grid-template-columns:1fr 1fr; column-gap:4rem; align-items:start; } }
+@media (min-width:900px) { .ws-two { grid-template-columns:1fr 1fr; } .ws-facts { grid-template-columns:1fr 1fr; } }
+@media (max-width:480px) { .ws-scroll .cost-table { display:table; font-size:0.78rem; } .ws-scroll .cost-table th, .ws-scroll .cost-table td { padding-left:0.3rem; padding-right:0.3rem; } .ws-scroll .cost-table th.num { white-space:normal; } .ws-opt { display:none; } .ws-sub { padding-left:0.9rem !important; } }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -386,31 +411,32 @@
     </div>
   </section>
 
+  <section class="section section--gray" id="stadtteil">
+    <div class="container">
+      <span class="section-label">Der Stadtteil</span>
+      <h2>So lebt es sich in Köln-Weiden</h2>
+      <div class="ws-two mb-8">
+        <div>
+          <p class="ws-text">Bis Ende des 19.&nbsp;Jahrhunderts war Weiden ein Straßendorf an der Aachener Straße. Nach dem Bau des Bahnhofs 1870 wuchs es nach Norden, ab 1905 entstand die Villenkolonie. In den 1960er-Jahren wurden die Üsdorfer Felder im Süden dicht bebaut, dort steht heute das Hochhausgebiet Weiden-Süd. Seit 1975 gehört Weiden zu Köln.</p>
+          <p class="ws-text">Heute leben hier 17.992 Menschen auf 3,66&nbsp;km².</p>
+        </div>
+        <div>
+          <div class="map-container"><a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.948&amp;mlon=6.86#map=13/50.948/6.86" target="_blank" rel="noopener noreferrer"><img src="/img/karten/e4af3387e7216d65.webp" width="960" height="540" alt="Karte von Köln-Weiden" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a></div>
+        </div>
+      </div>
+      <dl class="ws-facts">
+        <div><dt>Bahn</dt><dd>Stadtbahn 1 mit den Haltestellen Weiden Zentrum, Weiden Römergrab und Bahnstraße. S12 und S19 ab Weiden West, an der Grenze zu Lövenich.</dd></div>
+        <div><dt>Schulen</dt><dd>Clarenhofschule (GGS, Schulstraße), Albert-Schweitzer-Schule (GGS, Breslauer Straße) und Georg-Büchner-Gymnasium (Ostlandstraße).</dd></div>
+        <div><dt>Kitas</dt><dd>Zehn Kitas im Stadtteil, drei davon städtisch: Benfleetstraße, Bistritzer Straße und Aachener Straße.</dd></div>
+        <div><dt>Einkaufen</dt><dd>Rhein-Center an der Aachener Straße. Wochenmarkt mittwochs und samstags auf dem Emil-Schreiterer-Platz.</dd></div>
+        <div><dt>Sehenswert</dt><dd>Die römische Grabkammer aus dem 2.&nbsp;Jahrhundert an der Aachener Straße, 1843 zufällig entdeckt und heute zu besichtigen.</dd></div>
+        <div><dt>Sport</dt><dd>SV Weiden 1914/75 an der Ludwig-Jahn-Straße und das Schul- und Sportzentrum Weiden.</dd></div>
+      </dl>
+      <p class="ws-note">Quellen: Stadt Köln (Stadtteilporträt, Schul- und Kitaverzeichnis, Wochenmärkte), Museen der Stadt Köln, VRS-Fahrplan.</p>
+    </div>
+  </section>
+
   <section class="section" id="preise">
-    <style>
-.ws-scroll { overflow-x:auto; max-width:860px; }
-.ws-scroll .cost-table { margin:0; width:100%; }
-.ws-scroll .cost-table td a { text-decoration:underline; }
-.ws-note { font-size:0.8125rem; color:var(--gray-600); max-width:860px; margin-top:var(--space-3); }
-.ws-text { max-width:720px; line-height:1.75; margin-bottom:var(--space-4); }
-.ws-two { display:grid; gap:var(--space-8); }
-.ws-two > * { min-width:0; }
-.ws-facts { display:grid; gap:var(--space-4) var(--space-8); }
-.ws-facts dt { font-weight:700; margin-bottom:var(--space-1); }
-.ws-facts dd { line-height:1.7; color:var(--gray-600); }
-.ws-sub { padding-left:2rem !important; }
-.ws-faq details { border-bottom:1px solid var(--gray-200); }
-.ws-faq summary { list-style:none; cursor:pointer; padding:var(--space-3) 0; display:flex; justify-content:space-between; align-items:center; gap:var(--space-4); font-weight:600; }
-.ws-faq summary::-webkit-details-marker { display:none; }
-.ws-faq__icon { flex-shrink:0; width:32px; height:32px; border-radius:50%; background:var(--off-white); display:flex; align-items:center; justify-content:center; transition:transform 0.3s ease; }
-.ws-faq details[open] .ws-faq__icon { background:var(--navy); color:var(--white); transform:rotate(45deg); }
-.ws-faq__answer { padding-bottom:var(--space-6); font-size:0.9375rem; line-height:1.75; color:var(--gray-600); }
-.ws-faq__answer p + p { margin-top:var(--space-3); }
-.ws-faq__answer a { text-decoration:underline; font-weight:600; color:var(--text); }
-@media (min-width:900px) { .ws-faq { display:grid; grid-template-columns:1fr 1fr; column-gap:4rem; align-items:start; } }
-@media (min-width:900px) { .ws-two { grid-template-columns:1fr 1fr; } .ws-facts { grid-template-columns:1fr 1fr; } }
-@media (max-width:480px) { .ws-scroll .cost-table { display:table; font-size:0.78rem; } .ws-scroll .cost-table th, .ws-scroll .cost-table td { padding-left:0.3rem; padding-right:0.3rem; } .ws-scroll .cost-table th.num { white-space:normal; } .ws-opt { display:none; } .ws-sub { padding-left:0.9rem !important; } }
-    </style>
     <div class="container">
       <span class="section-label">Verkaufspreise 2025</span>
       <h2>Was Immobilien in Köln-Weiden kosten</h2>
@@ -473,32 +499,7 @@
   </section>
   <!-- VERKAUFT-END -->
 
-  <section class="section section--gray" id="stadtteil">
-    <div class="container">
-      <span class="section-label">Der Stadtteil</span>
-      <h2>So lebt es sich in Köln-Weiden</h2>
-      <div class="ws-two mb-8">
-        <div>
-          <p class="ws-text">Bis Ende des 19.&nbsp;Jahrhunderts war Weiden ein Straßendorf an der Aachener Straße. Nach dem Bau des Bahnhofs 1870 wuchs es nach Norden, ab 1905 entstand die Villenkolonie. In den 1960er-Jahren wurden die Üsdorfer Felder im Süden dicht bebaut, dort steht heute das Hochhausgebiet Weiden-Süd. Seit 1975 gehört Weiden zu Köln.</p>
-          <p class="ws-text">Heute leben hier 17.992 Menschen auf 3,66&nbsp;km².</p>
-        </div>
-        <div>
-          <div class="map-container"><a class="osm-static" href="https://www.openstreetmap.org/?mlat=50.948&amp;mlon=6.86#map=13/50.948/6.86" target="_blank" rel="noopener noreferrer"><img src="/img/karten/e4af3387e7216d65.webp" width="960" height="540" alt="Karte von Köln-Weiden" loading="lazy"><span>Karte © OpenStreetMap-Mitwirkende · Zum Vergrößern klicken</span></a></div>
-        </div>
-      </div>
-      <dl class="ws-facts">
-        <div><dt>Bahn</dt><dd>Stadtbahn 1 mit den Haltestellen Weiden Zentrum, Weiden Römergrab und Bahnstraße. S12 und S19 ab Weiden West, an der Grenze zu Lövenich.</dd></div>
-        <div><dt>Schulen</dt><dd>Clarenhofschule (GGS, Schulstraße), Albert-Schweitzer-Schule (GGS, Breslauer Straße) und Georg-Büchner-Gymnasium (Ostlandstraße).</dd></div>
-        <div><dt>Kitas</dt><dd>Zehn Kitas im Stadtteil, drei davon städtisch: Benfleetstraße, Bistritzer Straße und Aachener Straße.</dd></div>
-        <div><dt>Einkaufen</dt><dd>Rhein-Center an der Aachener Straße. Wochenmarkt mittwochs und samstags auf dem Emil-Schreiterer-Platz.</dd></div>
-        <div><dt>Sehenswert</dt><dd>Die römische Grabkammer aus dem 2.&nbsp;Jahrhundert an der Aachener Straße, 1843 zufällig entdeckt und heute zu besichtigen.</dd></div>
-        <div><dt>Sport</dt><dd>SV Weiden 1914/75 an der Ludwig-Jahn-Straße und das Schul- und Sportzentrum Weiden.</dd></div>
-      </dl>
-      <p class="ws-note">Quellen: Stadt Köln (Stadtteilporträt, Schul- und Kitaverzeichnis, Wochenmärkte), Museen der Stadt Köln, VRS-Fahrplan.</p>
-    </div>
-  </section>
-
-  <section class="section" id="fragen">
+  <section class="section section--gray" id="fragen">
     <div class="container">
       <span class="section-label">Häufige Fragen</span>
       <h2>Was Eigentümer in Weiden wissen wollen</h2>
@@ -509,15 +510,15 @@
           <div class="ws-faq__answer">
             <p>Freistehende Häuser wurden 2025 in Weiden im Schnitt für 751.812 € verkauft (5.030 €/m² Wohnfläche, 9 Verkäufe), Doppelhaushälften und Reihenendhäuser für 661.750 € (4.969 €/m², 14 Verkäufe).</p>
             <p>Die Spannen sind groß: Freistehende Häuser lagen zwischen 434.000 € und 1.110.000 €. Den Unterschied machen Grundstück, Wohnfläche, Zustand und Lage. Deshalb ersetzt der Durchschnitt keine Bewertung vor Ort.</p>
-            <p><a href="/immobilienbewertung.html">Haus kostenlos bewerten lassen</a></p>
+            <p class="ws-faq__links"><a href="/immobilienbewertung.html">Haus kostenlos bewerten lassen</a> <a href="/ratgeber/immobilienverkauf.html">Ratgeber: So wird der Marktwert ermittelt</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Was ist meine Eigentumswohnung in Weiden wert?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
             <p>Im Schnitt waren es 2025 beim Weiterverkauf 251.944 € oder 3.368 €/m². Wohnungen der Baujahre 1941 bis 1990 kamen auf 3.156 €/m², Wohnungen ab 1991 auf 4.432 €/m².</p>
-            <p>Viele Weidener Wohnungen liegen in größeren Wohnanlagen. Dort schauen Käufer und Banken genau auf Hausgeld, Rücklage, beschlossene Sanierungen und die Protokolle der Eigentümerversammlungen. Wer diese Fragen schon im Exposé beantwortet, verhandelt aus der besseren Position.</p>
-            <p><a href="/immobilienbewertung.html">Wohnung kostenlos bewerten lassen</a></p>
+            <p>Viele Weidener Wohnungen liegen in größeren Wohnanlagen. Dort schauen Käufer und Banken genau auf <a href="/ratgeber/wirtschaftsplan.html">Hausgeld und Rücklage</a>, beschlossene Sanierungen und die Protokolle der Eigentümerversammlungen. Wer diese Fragen schon im Exposé beantwortet, verhandelt aus der besseren Position.</p>
+            <p class="ws-faq__links"><a href="/immobilienbewertung.html">Wohnung kostenlos bewerten lassen</a> <a href="/ratgeber/wertentwicklung-immobilien-koeln.html">Ratgeber: 2015 gekauft, was ist die Wohnung heute wert?</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -525,21 +526,23 @@
           <div class="ws-faq__answer">
             <p>Eine leere Wohnung können auch Eigennutzer kaufen, eine vermietete vor allem Kapitalanleger. Anleger rechnen mit der Miete. Vereinfachtes Beispiel: 800 € Kaltmiete sind 9.600 € im Jahr. Erwartet der Käufer 4 % Rendite, zahlt er rund 240.000 €.</p>
             <p>Liegt Ihre Miete deutlich unter dem heutigen Niveau, drückt das den Preis. Der geplante Verkauf allein ist kein Kündigungsgrund. Ich rechne beide Wege mit Ihnen durch, bevor Sie sich entscheiden.</p>
-            <p><a href="/mietspiegel.html">Mietspiegel Köln ansehen</a></p>
+            <p class="ws-faq__links"><a href="/mietspiegel.html">Mietspiegel Köln ansehen</a> <a href="/ratgeber/kapitalanlage.html">Ratgeber: Welche Rendite Anleger erwarten</a> <a href="/ratgeber/eigenbedarfsklage.html">Ratgeber: Eigenbedarfskündigung</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Kann mein Grundstück in Weiden zusätzlich bebaut werden?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
             <p>Die 2025 verkauften freistehenden Häuser standen im Schnitt auf 554 m² Grund. Ob dort ein Anbau, ein zweites Haus oder eine Aufstockung möglich ist, regelt der Bebauungsplan. Wo es keinen gibt, zählt die Bebauung in der Nachbarschaft.</p>
-            <p>Vor dem Verkauf lohnt sich diese Prüfung: Zusätzliches Baurecht kann den Wert erhöhen und spricht andere Käufer an. Verbindlich ist am Ende nur die Auskunft der Stadt, zum Beispiel über eine Bauvoranfrage.</p>
+            <p>Vor dem Verkauf lohnt sich diese Prüfung: Zusätzliches Baurecht kann den Wert erhöhen und spricht andere Käufer an. Verbindlich ist am Ende nur die Auskunft der Stadt, zum Beispiel über eine <a href="/ratgeber/bauvoranfrage.html">Bauvoranfrage</a>.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/bau-turbo-baurechtsnovelle.html">Ratgeber: Was der Bau-Turbo ändert</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Welche Unterlagen brauche ich für den Verkauf?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
-            <p>Für jede Immobilie: Personalausweis, Energieausweis, Grundriss und Wohnflächenberechnung. Bei Eigentumswohnungen kommen Teilungserklärung mit Aufteilungsplan, Abgeschlossenheitsbescheinigung, die letzten drei Hausgeldabrechnungen, die Protokolle der letzten drei Eigentümerversammlungen und der aktuelle Wirtschaftsplan dazu.</p>
-            <p>Grundbuchauszug, Flurkarte und die Auskunft aus dem Baulastenverzeichnis besorge ich. Fehlt Ihnen etwas, sagen Sie es mir früh, denn manche Unterlagen brauchen einige Wochen.</p>
+            <p>Für jede Immobilie: Personalausweis, <a href="/ratgeber/energieausweis.html">Energieausweis</a>, Grundriss und <a href="/ratgeber/wohnflaechenberechnung.html">Wohnflächenberechnung</a>. Bei Eigentumswohnungen kommen Teilungserklärung mit Aufteilungsplan, Abgeschlossenheitsbescheinigung, die letzten drei Hausgeldabrechnungen, die Protokolle der letzten drei Eigentümerversammlungen und der aktuelle <a href="/ratgeber/wirtschaftsplan.html">Wirtschaftsplan</a> dazu.</p>
+            <p><a href="/ratgeber/grundbuchauszug-anfordern.html">Grundbuchauszug</a>, <a href="/ratgeber/flurkarte.html">Flurkarte</a> und die Auskunft aus dem <a href="/ratgeber/baulastenverzeichnis.html">Baulastenverzeichnis</a> besorge ich. Fehlt Ihnen etwas, sagen Sie es mir früh, denn manche Unterlagen brauchen einige Wochen.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/unterlagen-immobilienverkauf.html">Ratgeber: Alle Unterlagen für den Verkauf</a> <a href="/ratgeber/was-braucht-der-notar-fuer-den-kaufvertrag.html">Ratgeber: Was der Notar braucht</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -547,6 +550,7 @@
           <div class="ws-faq__answer">
             <p>Rechnen Sie mit drei bis sechs Monaten bis zum Geldeingang: zwei bis vier Wochen für Bewertung und Vorbereitung, vier bis zwölf Wochen für die Vermarktung und vier bis acht Wochen vom Notartermin bis zur Zahlung.</p>
             <p>Am meisten Zeit kosten ein zu hoher Startpreis und fehlende Unterlagen. Beides lässt sich vorher klären.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/kaufvertrag.html">Ratgeber: Der Kaufvertrag</a> <a href="/ratgeber/grundschuld-loeschen.html">Ratgeber: Grundschuld löschen</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -554,6 +558,7 @@
           <div class="ws-faq__answer">
             <p>Marktüblich sind in Köln 3,57 % des Kaufpreises inklusive Mehrwertsteuer je Partei, fällig nur bei Erfolg. Beim Weidener Durchschnittspreis für eine Wohnung (251.944 €) sind das rund 8.990 €, bei einer Doppelhaushälfte (661.750 €) rund 23.620 €.</p>
             <p>Verkaufen Sie eine Wohnung oder ein Einfamilienhaus an private Käufer und wird der Makler für beide Seiten tätig, zahlen beide gleich viel. So steht es in § 656c BGB.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/maklerkosten-beim-immobilienkauf.html">Ratgeber: Maklerkosten im Detail</a> <a href="/ratgeber/leistungen-makler.html">Ratgeber: Was ein Makler leistet</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -561,6 +566,7 @@
           <div class="ws-faq__answer">
             <p>Liegen zwischen Kauf und Verkauf mehr als zehn Jahre, ist der Gewinn bei Privatpersonen in der Regel steuerfrei. Steuerfrei bleibt er auch vorher, wenn Sie im Verkaufsjahr und in den beiden Jahren davor selbst dort gewohnt haben.</p>
             <p>Bei einer vermieteten Wohnung, die Sie vor weniger als zehn Jahren gekauft haben, kann die Steuer hoch ausfallen. Sprechen Sie dann vor dem Notartermin mit Ihrem Steuerberater.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/spekulationssteuer.html">Ratgeber: Spekulationssteuer</a></p>
           </div>
         </details>
       </div>
@@ -569,7 +575,8 @@
           <summary>Wir haben ein Haus in Weiden geerbt. Was nun?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
             <p>Für die Zehnjahresfrist zählt der Kauf durch den Erblasser, nicht der Erbfall. Bei einem Haus, das die Eltern vor Jahrzehnten gekauft haben, ist sie längst abgelaufen.</p>
-            <p>Eine Erbengemeinschaft kann nur gemeinsam verkaufen, alle müssen zustimmen. Eine neutrale Bewertung hilft dabei oft weiter, weil alle über dieselbe Zahl sprechen. Ich stimme mich auf Wunsch mit allen Erben ab.</p>
+            <p>Eine <a href="/ratgeber/erbengemeinschaft.html">Erbengemeinschaft</a> kann nur gemeinsam verkaufen, alle müssen zustimmen. Eine neutrale Bewertung hilft dabei oft weiter, weil alle über dieselbe Zahl sprechen. Ich stimme mich auf Wunsch mit allen Erben ab.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/geerbte-immobilie-verkaufen.html">Ratgeber: Geerbte Immobilie verkaufen</a> <a href="/ratgeber/erbschaftsteuer-immobilie.html">Ratgeber: Erbschaftsteuer</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -577,13 +584,15 @@
           <div class="ws-faq__answer">
             <p>Ja. Er muss spätestens bei der Besichtigung vorliegen. Gibt es ihn schon, wenn die Anzeige erscheint, gehören seine Kennwerte hinein. Bei Verstößen droht ein Bußgeld von bis zu 10.000 €.</p>
             <p>In Weiden ist das Thema wichtig, weil 110 der 132 im Jahr 2025 verkauften Wohnungen aus den Baujahren 1941 bis 1990 stammen. Bei Eigentumswohnungen gilt der Ausweis für das ganze Gebäude, fragen Sie also zuerst die Hausverwaltung.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/energieausweis.html">Ratgeber: Bedarfs- oder Verbrauchsausweis?</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Muss ich vor dem Verkauf sanieren?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
-            <p>Nein. Bestimmte Nachrüstpflichten treffen den Käufer: Hat der Eigentümer ein Ein- oder Zweifamilienhaus am 1. Februar 2002 selbst bewohnt, muss der neue Eigentümer binnen zwei Jahren die oberste Geschossdecke und zugängliche Leitungen in unbeheizten Räumen dämmen, falls das noch fehlt (§§ 35 und 69 GModG).</p>
+            <p>Nein. Bestimmte Nachrüstpflichten treffen den Käufer: Hat der Eigentümer ein Ein- oder Zweifamilienhaus am 1. Februar 2002 selbst bewohnt, muss der neue Eigentümer binnen zwei Jahren die oberste Geschossdecke und zugängliche Leitungen in unbeheizten Räumen <a href="/ratgeber/daemmung-bei-immobilien.html">dämmen</a>, falls das noch fehlt (§§ 35 und 69 GModG).</p>
             <p>Käufer rechnen solche Kosten in ihr Angebot ein. Ob sich einzelne Arbeiten vorher lohnen, sehen wir uns vor Ort an. Bekannte Mängel gehören in jedem Fall auf den Tisch.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/heizungsgesetz-aenderung.html">Ratgeber: Was das GModG vorschreibt</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -591,21 +600,23 @@
           <div class="ws-faq__answer">
             <p>Er ist ein Durchschnittswert für den Boden in einer Zone, ohne das Gebäude. In Weiden reicht er von 850 bis 1.450 €/m². Das Finanzamt nutzt ihn, Käufer orientieren sich daran.</p>
             <p>Ihr Grundstück kann davon abweichen, etwa durch Zuschnitt, Größe oder Baurecht. Der Bodenrichtwert ist also ein Ausgangspunkt und kein Verkaufspreis. Alle elf Weidener Zonen finden Sie unten auf dieser Seite.</p>
-            <p><a href="#bodenrichtwert">Zu den Bodenrichtwerten in Weiden</a></p>
+            <p class="ws-faq__links"><a href="#bodenrichtwert">Zu den Bodenrichtwerten in Weiden</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Warum steht im Preisverlauf ein höherer Wert als in der Tabelle?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
-            <p>Beide Werte stammen vom Gutachterausschuss, messen aber Verschiedenes. Der Preisverlauf zeigt Wohnungen mit 60 bis 100 m² und enthält auch Neubau und umgewandelte Mietwohnungen.</p>
+            <p>Beide Werte stammen aus dem <a href="/ratgeber/grundstuecksmarktbericht-koeln.html">Grundstücksmarktbericht</a> des Gutachterausschusses, messen aber Verschiedenes. Der Preisverlauf zeigt Wohnungen mit 60 bis 100 m² und enthält auch Neubau und umgewandelte Mietwohnungen.</p>
             <p>Die 3.368 €/m² in der Tabelle gelten für 2025 und nur für den Weiterverkauf, dafür in allen Größen. Aus der Differenz lässt sich also kein Preisrückgang ablesen.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/grundstuecksmarktbericht-koeln.html">Ratgeber: Grundstücksmarktbericht Köln</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
           <summary>Kann ich verkaufen und trotzdem wohnen bleiben?<span class="ws-faq__icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
           <div class="ws-faq__answer">
-            <p>Ja. Möglich ist das über ein Wohnrecht oder einen Nießbrauch, der beim Verkauf im Grundbuch eingetragen wird. Alternativ mieten Sie Ihr Haus vom Käufer zurück.</p>
+            <p>Ja. Möglich ist das über ein <a href="/ratgeber/niessbrauch-wohnrecht.html">Wohnrecht oder einen Nießbrauch</a>, der beim Verkauf im Grundbuch eingetragen wird. Alternativ mieten Sie Ihr Haus vom Käufer zurück.</p>
             <p>Der Kaufpreis fällt dann niedriger aus, weil der Käufer die Immobilie zunächst nicht selbst nutzen kann. Wie viel das ausmacht, hängt vor allem von Ihrem Alter und der vereinbarten Nutzung ab.</p>
+            <p class="ws-faq__links"><a href="/ratgeber/niessbrauch-wohnrecht.html">Ratgeber: Nießbrauch und Wohnrecht</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -613,7 +624,7 @@
           <div class="ws-faq__answer">
             <p>Sie starten online oder rufen mich an. Danach komme ich zu Ihnen und sehe mir Lage, Zustand, Grundriss und Unterlagen an. Das dauert etwa eine halbe Stunde.</p>
             <p>Sie bekommen eine realistische Preisspanne und die Begründung dazu. Die Bewertung ist kostenlos und verpflichtet Sie zu nichts.</p>
-            <p><a href="/immobilienbewertung.html">Online-Bewertung starten</a></p>
+            <p class="ws-faq__links"><a href="/immobilienbewertung.html">Online-Bewertung starten</a></p>
           </div>
         </details>
         <details class="ws-faq__item">
@@ -628,7 +639,7 @@
     </div>
   </section>
 
-  <section class="section section--gray">
+  <section class="section">
     <div class="container">
       <div class="cta-box">
         <span class="section-label">Jetzt beraten lassen</span>
@@ -642,7 +653,7 @@
     </div>
   </section>
 
-  <section class="section" id="bodenrichtwert">
+  <section class="section section--gray" id="bodenrichtwert">
     <div class="container">
       <span class="section-label">Grundstückswerte</span>
       <h2>Bodenrichtwert Köln-Weiden: 850 bis 1.450 € je Quadratmeter</h2>
