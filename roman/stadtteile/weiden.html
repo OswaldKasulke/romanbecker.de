@@ -331,13 +331,27 @@
   <link rel="stylesheet" href="shared.css">
 <link rel="preload" href="/footer.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/footer.css?v=2"></noscript>
   <style>
-.ws-scroll { overflow-x:auto; max-width:860px; }
+.ws-scroll { overflow-x:auto; }
 .ws-scroll .cost-table { margin:0; width:100%; }
 .ws-scroll .cost-table td a { text-decoration:underline; }
-.ws-note { font-size:0.8125rem; color:var(--gray-600); max-width:860px; margin-top:var(--space-3); }
-.ws-text { max-width:720px; line-height:1.75; margin-bottom:var(--space-4); }
+.ws-note { font-size:0.8125rem; color:var(--gray-600); margin-top:var(--space-3); }
+.ws-text { line-height:1.75; margin-bottom:var(--space-4); }
 .ws-two { display:grid; gap:var(--space-8); }
 .ws-two > * { min-width:0; }
+.ws-head { display:grid; margin-bottom:var(--space-4); }
+.ws-head > * { min-width:0; }
+.ws-tri { display:grid; gap:var(--space-4); }
+.ws-tri > * { min-width:0; }
+.ws-tri figure { margin:0; }
+.ws-tri svg { display:block; width:100%; height:auto; }
+.ws-block { margin-top:var(--space-12); }
+.ws-scroll .ws-fak { display:table; }
+@media (min-width:900px) {
+  .ws-head { grid-template-columns:1fr 1fr; column-gap:var(--space-8); align-items:start; }
+  .ws-head .ws-text { margin:1.75rem 0 var(--space-2); }
+  .ws-tri { grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; gap:0 var(--space-8); }
+  .ws-tri__side { grid-column:2; grid-row:1 / span 2; }
+}
 .ws-facts { display:grid; gap:var(--space-4) var(--space-8); }
 .ws-facts dt { font-weight:700; margin-bottom:var(--space-1); }
 .ws-facts dd { line-height:1.7; color:var(--gray-600); }
@@ -349,7 +363,6 @@
 .ws-calc dd { margin:0; white-space:nowrap; font-variant-numeric:tabular-nums; }
 .ws-calc dt small { display:block; font-size:0.8125rem; color:var(--gray-600); }
 .ws-calc__zw { font-weight:600; }
-.ws-scroll .ws-fak { max-width:480px; }
 .ws-calc__sum { display:flex; flex-direction:column; gap:var(--space-1); margin:0 0 var(--space-4); padding-top:var(--space-4); border-top:2px solid var(--navy); }
 .ws-calc__sum span { font-size:0.875rem; color:var(--gray-600); }
 .ws-calc__sum strong { font-size:1.5rem; line-height:1.2; }
@@ -452,9 +465,11 @@
 
   <section class="section" id="preise">
     <div class="container">
-      <span class="section-label">Immobilienpreise Köln Weiden 2025</span>
-      <h2>Was Immobilien in Köln-Weiden kosten</h2>
-      <p class="ws-text">Die Immobilienpreise in Weiden stammen hier aus beurkundeten Kaufverträgen. Angebotspreise sind nicht dabei. Der Quadratmeterpreis lag 2025 bei Häusern im Schnitt um 5.000&nbsp;€, bei Eigentumswohnungen im Weiterverkauf bei 3.368&nbsp;€. Insgesamt wurden 132 Wohnungen weiterverkauft. Mehr waren es im Stadtbezirk Lindenthal nur im Stadtteil Lindenthal selbst.</p>
+      <div class="ws-head">
+        <div><span class="section-label">Immobilienpreise Köln Weiden 2025</span>
+      <h2>Was Immobilien in Köln-Weiden kosten</h2></div>
+        <p class="ws-text">Die Immobilienpreise in Weiden stammen hier aus beurkundeten Kaufverträgen. Angebotspreise sind nicht dabei. Der Quadratmeterpreis lag 2025 bei Häusern im Schnitt um 5.000&nbsp;€, bei Eigentumswohnungen im Weiterverkauf bei 3.368&nbsp;€. Insgesamt wurden 132 Wohnungen weiterverkauft. Mehr waren es im Stadtbezirk Lindenthal nur im Stadtteil Lindenthal selbst.</p>
+      </div>
       <div class="ws-scroll">
       <table class="cost-table">
         <thead><tr><th>Objektart</th><th class="num">Verkäufe</th><th class="num">Ø Kaufpreis</th><th class="num">Ø je m²</th><th class="num ws-opt">Spanne je m²</th></tr></thead>
@@ -469,34 +484,44 @@
       </table>
       </div>
       <p class="ws-note">Quelle: <a href="https://www.gars.nrw/images/user/GA_K%C3%B6ln/GMB2026_Digitalversion.pdf" target="_blank" rel="noopener" style="text-decoration:underline;">Grundstücksmarktbericht 2026 für die Stadt Köln</a>, Kapitel 5.1.2 und 6.1, Berichtsjahr 2025. Mehrfamilienhäuser weist der Bericht nur für den ganzen Stadtbezirk Lindenthal aus: Ø 3.743 €/m², Dreifamilienhäuser Ø 5.561 €/m².</p>
-      <h3 style="margin-top:var(--space-8);">Eigentumswohnungen in Weiden: ab Baujahr 1991 über 1.200&nbsp;€ mehr je Quadratmeter</h3>
+      <div class="ws-two ws-block">
+        <div>
+      <h3>Eigentumswohnungen in Weiden: ab Baujahr 1991 über 1.200&nbsp;€ mehr je Quadratmeter</h3>
       <p class="ws-text">Von den 132 weiterverkauften Wohnungen stammen 110 aus den Jahren 1941 bis 1990. Sie kosteten im Schnitt 3.156&nbsp;€/m², Wohnungen ab Baujahr 1991 dagegen 4.432&nbsp;€/m².</p>
       <p class="ws-text" style="margin-bottom:0;">Wenn Sie eine ältere Wohnung verkaufen möchten, zum Beispiel aus den 1970er-Jahren, hilft Ihnen der Durchschnitt des Stadtteils deshalb wenig. Vergleichen Sie lieber mit Wohnungen in ähnlichen Häusern. Auf den Preis wirken sich auch das Hausgeld, die Instandhaltungsrücklage, beschlossene Sanierungen, die Etage und ein Aufzug aus. Diese Angaben fehlen in der Tabelle.</p>
-      <h3 id="bodenrichtwert" style="margin-top:var(--space-8);">Bodenrichtwert Köln-Weiden: 850 bis 1.450 € je Quadratmeter</h3>
+        </div>
+        <div>
+      <h3 id="bodenrichtwert">Bodenrichtwert Köln-Weiden: 850 bis 1.450 € je Quadratmeter</h3>
       <p class="ws-text">Wer in Köln-Weiden ein Grundstück verkaufen möchte, schaut am besten zuerst auf den Bodenrichtwert. Der Gutachterausschuss führt in Weiden elf Zonen für Wohnbauland. Am höchsten liegt der Wert an der Bahnstraße mit 1.450&nbsp;€/m².</p>
       <p class="ws-text">Bei einem älteren Haus auf großem Grundstück steckt oft ein großer Teil des Werts im Boden. Dann kommt es darauf an, was dort zusätzlich gebaut werden darf.</p>
       <p class="ws-note">Quelle: <a href="https://www.boris.nrw.de/boris-nrw/" target="_blank" rel="noopener" style="text-decoration:underline;">BORIS NRW</a>, Stichtag 01.01.2026.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- PREISENTWICKLUNG (scripts/gen-preisentwicklung.py) -->
   <section class="section section--gray" id="preisentwicklung">
     <div class="container">
-      <span class="section-label">Preisentwicklung</span>
+      <div class="ws-tri">
+        <div><span class="section-label">Preisentwicklung</span>
       <h2>Wohnungspreise in Köln-Weiden von 2015 bis 2024</h2>
-      <p class="ws-text">Wohnungen mit 60 bis 100&nbsp;m² kosteten 2015 im Mittel 1.938&nbsp;€/m² und 2024 dann 3.910&nbsp;€/m². Das sind +102&nbsp;%.</p>
-      <figure style="margin:0 0 var(--space-4);">
-        <svg viewBox="0 0 560 290" width="100%" role="img" aria-label="Mittlerer Kaufpreis für Eigentumswohnungen in Köln-Weiden von 2015 bis 2024 in Euro je Quadratmeter" style="display:block;max-width:620px;height:auto;"><line x1="66" x2="542" y1="254.0" y2="254.0" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="258.0" text-anchor="end" font-size="15" fill="var(--gray-600)">0 €</text><line x1="66" x2="542" y1="208.4" y2="208.4" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="212.4" text-anchor="end" font-size="15" fill="var(--gray-600)">1.000 €</text><line x1="66" x2="542" y1="162.8" y2="162.8" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="166.8" text-anchor="end" font-size="15" fill="var(--gray-600)">2.000 €</text><line x1="66" x2="542" y1="117.2" y2="117.2" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="121.2" text-anchor="end" font-size="15" fill="var(--gray-600)">3.000 €</text><line x1="66" x2="542" y1="71.6" y2="71.6" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="75.6" text-anchor="end" font-size="15" fill="var(--gray-600)">4.000 €</text><line x1="66" x2="542" y1="26.0" y2="26.0" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="30.0" text-anchor="end" font-size="15" fill="var(--gray-600)">5.000 €</text><text x="66.0" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">2015</text><text x="118.9" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">16</text><text x="171.8" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">17</text><text x="224.7" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">18</text><text x="277.6" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">19</text><text x="330.4" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">20</text><text x="383.3" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">21</text><text x="436.2" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">22</text><text x="489.1" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">23</text><text x="542.0" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">2024</text><polyline points="66.0,165.6 118.9,137.0 171.8,111.1 224.7,96.5 277.6,105.7 330.4,96.1 383.3,81.4 436.2,77.3 489.1,68.4 542.0,75.7" fill="none" stroke="var(--navy)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="66.0" cy="165.6" r="4" fill="var(--navy)"><title>2015: 1.938 €/m²</title></circle><circle cx="118.9" cy="137.0" r="4" fill="var(--navy)"><title>2016: 2.565 €/m²</title></circle><circle cx="171.8" cy="111.1" r="4" fill="var(--navy)"><title>2017: 3.133 €/m²</title></circle><circle cx="224.7" cy="96.5" r="4" fill="var(--navy)"><title>2018: 3.453 €/m²</title></circle><circle cx="277.6" cy="105.7" r="4" fill="var(--navy)"><title>2019: 3.253 €/m²</title></circle><circle cx="330.4" cy="96.1" r="4" fill="var(--navy)"><title>2020: 3.463 €/m²</title></circle><circle cx="383.3" cy="81.4" r="4" fill="var(--navy)"><title>2021: 3.785 €/m²</title></circle><circle cx="436.2" cy="77.3" r="4" fill="var(--navy)"><title>2022: 3.875 €/m²</title></circle><circle cx="489.1" cy="68.4" r="4" fill="var(--navy)"><title>2023: 4.070 €/m²</title></circle><circle cx="542.0" cy="75.7" r="4" fill="var(--navy)"><title>2024: 3.910 €/m²</title></circle><text x="66.0" y="187.6" text-anchor="start" font-size="16" font-weight="600" fill="var(--navy)">1.938 €</text><text x="542.0" y="97.7" text-anchor="end" font-size="16" font-weight="600" fill="var(--navy)">3.910 €</text></svg>
+      <p class="ws-text">Wohnungen mit 60 bis 100&nbsp;m² kosteten 2015 im Mittel 1.938&nbsp;€/m² und 2024 dann 3.910&nbsp;€/m². Das sind +102&nbsp;%.</p></div>
+        <figure class="ws-tri__side">
+        <svg viewBox="0 0 560 290" width="100%" role="img" aria-label="Mittlerer Kaufpreis für Eigentumswohnungen in Köln-Weiden von 2015 bis 2024 in Euro je Quadratmeter" ><line x1="66" x2="542" y1="254.0" y2="254.0" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="258.0" text-anchor="end" font-size="15" fill="var(--gray-600)">0 €</text><line x1="66" x2="542" y1="208.4" y2="208.4" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="212.4" text-anchor="end" font-size="15" fill="var(--gray-600)">1.000 €</text><line x1="66" x2="542" y1="162.8" y2="162.8" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="166.8" text-anchor="end" font-size="15" fill="var(--gray-600)">2.000 €</text><line x1="66" x2="542" y1="117.2" y2="117.2" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="121.2" text-anchor="end" font-size="15" fill="var(--gray-600)">3.000 €</text><line x1="66" x2="542" y1="71.6" y2="71.6" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="75.6" text-anchor="end" font-size="15" fill="var(--gray-600)">4.000 €</text><line x1="66" x2="542" y1="26.0" y2="26.0" stroke="var(--gray-200)" stroke-width="1"/><text x="58" y="30.0" text-anchor="end" font-size="15" fill="var(--gray-600)">5.000 €</text><text x="66.0" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">2015</text><text x="118.9" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">16</text><text x="171.8" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">17</text><text x="224.7" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">18</text><text x="277.6" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">19</text><text x="330.4" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">20</text><text x="383.3" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">21</text><text x="436.2" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">22</text><text x="489.1" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">23</text><text x="542.0" y="278" text-anchor="middle" font-size="14" fill="var(--gray-600)">2024</text><polyline points="66.0,165.6 118.9,137.0 171.8,111.1 224.7,96.5 277.6,105.7 330.4,96.1 383.3,81.4 436.2,77.3 489.1,68.4 542.0,75.7" fill="none" stroke="var(--navy)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="66.0" cy="165.6" r="4" fill="var(--navy)"><title>2015: 1.938 €/m²</title></circle><circle cx="118.9" cy="137.0" r="4" fill="var(--navy)"><title>2016: 2.565 €/m²</title></circle><circle cx="171.8" cy="111.1" r="4" fill="var(--navy)"><title>2017: 3.133 €/m²</title></circle><circle cx="224.7" cy="96.5" r="4" fill="var(--navy)"><title>2018: 3.453 €/m²</title></circle><circle cx="277.6" cy="105.7" r="4" fill="var(--navy)"><title>2019: 3.253 €/m²</title></circle><circle cx="330.4" cy="96.1" r="4" fill="var(--navy)"><title>2020: 3.463 €/m²</title></circle><circle cx="383.3" cy="81.4" r="4" fill="var(--navy)"><title>2021: 3.785 €/m²</title></circle><circle cx="436.2" cy="77.3" r="4" fill="var(--navy)"><title>2022: 3.875 €/m²</title></circle><circle cx="489.1" cy="68.4" r="4" fill="var(--navy)"><title>2023: 4.070 €/m²</title></circle><circle cx="542.0" cy="75.7" r="4" fill="var(--navy)"><title>2024: 3.910 €/m²</title></circle><text x="66.0" y="187.6" text-anchor="start" font-size="16" font-weight="600" fill="var(--navy)">1.938 €</text><text x="542.0" y="97.7" text-anchor="end" font-size="16" font-weight="600" fill="var(--navy)">3.910 €</text></svg>
       </figure>
-      <p class="ws-note">Quelle: Gutachterausschuss. Enthält Neubau, Umwandlung und Weiterverkauf und ist deshalb nicht direkt mit der Tabelle oben vergleichbar.</p>
+        <div><p class="ws-note">Quelle: Gutachterausschuss. Enthält Neubau, Umwandlung und Weiterverkauf und ist deshalb nicht direkt mit der Tabelle oben vergleichbar.</p></div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="beispiele">
     <div class="container">
-      <span class="section-label">So rechne ich</span>
-      <h2>Immobilienbewertung Köln Weiden: drei Beispielberechnungen</h2>
-      <p class="ws-text">Ich beginne mit dem Immobilienrichtwert. Das ist ein amtlicher Durchschnittswert je Quadratmeter Wohnfläche für eine typische Immobilie in der Zone. In Weiden Nord ist das zum Beispiel eine Wohnung mit 60&nbsp;m² in einem Haus von 1975. Weicht Ihre Immobilie davon ab, passe ich den Wert an.</p>
+      <div class="ws-head">
+        <div><span class="section-label">So rechne ich</span>
+      <h2>Immobilienbewertung Köln Weiden: drei Beispielberechnungen</h2></div>
+        <p class="ws-text">Ich beginne mit dem Immobilienrichtwert. Das ist ein amtlicher Durchschnittswert je Quadratmeter Wohnfläche für eine typische Immobilie in der Zone. In Weiden Nord ist das zum Beispiel eine Wohnung mit 60&nbsp;m² in einem Haus von 1975. Weicht Ihre Immobilie davon ab, passe ich den Wert an.</p>
+      </div>
       <div class="ws-calcs">
         <div class="card ws-calc">
           <h3>Kleine Wohnung, 50&nbsp;m²</h3>
@@ -536,10 +561,13 @@
           <p class="ws-calc__txt">Wenn Sie so ein Haus verkaufen, gehen Schäden an Dach, Heizung oder Leitungen zusätzlich ab. Das günstigste Haus dieser Art wurde 2025 in Weiden für 3.965&nbsp;€/m² verkauft. Bei 140&nbsp;m² wären das rund 555.000&nbsp;€.</p>
         </div>
       </div>
-      <h3 style="margin-top:var(--space-8);">Wer legt fest, dass eine Wohnung von 1995 20&nbsp;% mehr wert ist?</h3>
+      <div class="ws-tri ws-block">
+        <div>
+      <h3>Wer legt fest, dass eine Wohnung von 1995 20&nbsp;% mehr wert ist?</h3>
       <p class="ws-text">Der Gutachterausschuss für Grundstückswerte in der Stadt Köln. Er bekommt jeden beurkundeten Kaufvertrag und rechnet daraus aus, wie stark Baujahr, Größe oder Ausstattung den Preis verändern. Die Faktoren stehen im Grundstücksmarktbericht 2026, für Häuser auf den Seiten 80 bis 82, für Wohnungen auf den Seiten 146 und 147.</p>
-      <p class="ws-text">Für das Baujahr einer Wohnung gelten in ganz Köln diese Faktoren:</p>
-      <div class="ws-scroll">
+      <p class="ws-text">Für das Baujahr einer Wohnung gelten in ganz Köln die Faktoren aus der Tabelle.</p>
+        </div>
+        <div class="ws-tri__side"><div class="ws-scroll">
       <table class="cost-table ws-fak">
         <thead><tr><th>Baujahr</th><th class="num">Faktor</th><th class="num">gegenüber 1975</th></tr></thead>
         <tbody>
@@ -553,9 +581,12 @@
           <tr><td>2011–2022</td><td class="num">1,33</td><td class="num">+33&nbsp;%</td></tr>
         </tbody>
       </table>
-      </div>
-      <p class="ws-text" style="margin-top:var(--space-4);">Die Musterwohnung ist von 1975 und hat den Faktor 1,00, eine Wohnung von 1995 hat den Faktor 1,20. 1,20 geteilt durch 1,00 ergibt 1,20, also 20&nbsp;% mehr. Aus 3.390&nbsp;€ werden 4.068&nbsp;€ je Quadratmeter.</p>
+      </div></div>
+        <div>
+      <p class="ws-text">Die Musterwohnung ist von 1975 und hat den Faktor 1,00, eine Wohnung von 1995 hat den Faktor 1,20. 1,20 geteilt durch 1,00 ergibt 1,20, also 20&nbsp;% mehr. Aus 3.390&nbsp;€ werden 4.068&nbsp;€ je Quadratmeter.</p>
       <p class="ws-text">Bei den Verkäufen in Weiden war der Abstand noch größer. Wohnungen ab Baujahr 1991 kosteten 2025 im Schnitt 4.432&nbsp;€/m², die aus den Jahren 1941 bis 1990 nur 3.156&nbsp;€/m². Das sind 40&nbsp;% Unterschied, in denen aber auch andere Größen und Lagen stecken. Der Faktor misst nur das Baujahr und ist deshalb kleiner.</p>
+        </div>
+      </div>
       <p class="ws-note">Quellen: <a href="https://www.gars.nrw/images/user/GA_K%C3%B6ln/GMB2026_Digitalversion.pdf" target="_blank" rel="noopener" style="text-decoration:underline;">Grundstücksmarktbericht 2026 für die Stadt Köln</a> (Faktoren und Verkaufspreise) und <a href="https://www.boris.nrw.de/boris-nrw/" target="_blank" rel="noopener" style="text-decoration:underline;">BORIS NRW</a> (Immobilienrichtwerte zum 01.01.2026). Der Rechner auf BORIS NRW nimmt bei der Wohnfläche Zwischenwerte und kann leicht abweichen. Die Beispiele sind frei gewählt und ersetzen keine Bewertung. Garage, Schäden und genaue Lage sind nicht eingerechnet.</p>
     </div>
   </section>
