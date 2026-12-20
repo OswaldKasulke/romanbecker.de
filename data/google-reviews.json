@@ -3,9 +3,27 @@
   "profile_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
   "place_id": "ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
   "rating": "5,0",
-  "count": 46,
-  "checked_at": "2026-12-17",
+  "count": 47,
+  "checked_at": "2026-12-20",
   "reviews": [
+    {
+      "id": "",
+      "author": "K H",
+      "stars": 5,
+      "text": "Kompetent und sehr freundlich, vielen Dank!",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
+      "verified_at": "2026-12-20",
+      "published": "2026-12-19"
+    },
+    {
+      "id": "",
+      "author": "Rainer Kirsch",
+      "stars": 5,
+      "text": "Roman Becker ist einer der kompetentesten Immobilienmakler den ich bisher kennengelernt habe. Und ich kenne besonders in Köln, sehr viele. Perfekt vorbereitet, verbindlich und empathisch. Ich kann Herrn Becker und sein Team (TBB) uneingeschränkt empfehlen. Cheers Rainer",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Roman%20Becker%20Immobilien&query_place_id=ChIJ1UyDnGMlv0cRMVr3pf0D9KE",
+      "verified_at": "2026-12-20",
+      "published": "2026-12-17"
+    },
     {
       "id": "",
       "author": "Jens Diegelmann",
