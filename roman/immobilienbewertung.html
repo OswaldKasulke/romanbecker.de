@@ -1259,15 +1259,25 @@
       'field-vermietet': 'Vermietung', 'field-mietdauer': 'Vermietet seit', 'field-vermietet-miete': 'Monatliche Nettokaltmiete',
       'field-vorname': 'Vorname', 'field-nachname': 'Nachname', 'field-email': 'E-Mail', 'field-telefon': 'Telefon'
     };
+    var MAX_WOHNFLAECHE = 10000, MAX_GRUNDSTUECK = 100000;
+    var zuGrossTexte = {
+      'field-wohnflaeche': 'Bitte prüfen Sie die Wohnfläche: höchstens 10.000 m².',
+      'field-grundstueck': 'Bitte prüfen Sie die Grundstücksfläche: höchstens 100.000 m².'
+    };
     function fehlendeMelden() {
       var box = document.querySelector('.step.active .fehlende-angaben');
       if (!box) return;
       var offen = Object.keys(pflichtTexte).filter(function (id) {
         var el = document.getElementById(id);
-        return el && el.classList.contains('field--error') && el.style.display !== 'none';
+        return el && el.classList.contains('field--error') && !el.classList.contains('field--zugross') && el.style.display !== 'none';
       }).map(function (id) { return pflichtTexte[id]; });
-      box.textContent = offen.length ? 'Es fehlt noch: ' + offen.join(', ') + '.' : '';
-      box.style.display = offen.length ? 'block' : 'none';
+      var saetze = Object.keys(zuGrossTexte).filter(function (id) {
+        var el = document.getElementById(id);
+        return el.classList.contains('field--zugross') && el.style.display !== 'none';
+      }).map(function (id) { return zuGrossTexte[id]; });
+      if (offen.length) saetze.unshift('Es fehlt noch: ' + offen.join(', ') + '.');
+      box.textContent = saetze.join(' ');
+      box.style.display = saetze.length ? 'block' : 'none';
     }
 
     function nextStep(from) {
@@ -1353,7 +1363,18 @@
         var fieldWf = document.getElementById('field-wohnflaeche');
         var art = document.querySelector('input[name="objektart"]:checked').value;
 
-        if (art !== 'grundstueck' && art !== 'mehrfamilienhaus' && (!wf.value || parseFloat(wf.value) < 10)) {
+        // Obergrenzen (identisch auf allen vier Seiten): faengt Tippfehler ab,
+        // aus denen sonst Milliardenwerte entstehen. Nur sichtbare Felder.
+        var wfZuGross = art !== 'grundstueck' && parseFloat(wf.value) > MAX_WOHNFLAECHE;
+        var fieldGs = document.getElementById('field-grundstueck');
+        var gsZuGross = (art === 'haus' || art === 'grundstueck') &&
+          parseFloat(document.getElementById('grundstuecksflaeche').value) > MAX_GRUNDSTUECK;
+        fieldWf.classList.toggle('field--zugross', wfZuGross);
+        fieldGs.classList.toggle('field--zugross', gsZuGross);
+        fieldGs.classList.toggle('field--error', gsZuGross);
+        if (gsZuGross) valid = false;
+
+        if (wfZuGross || (art !== 'grundstueck' && art !== 'mehrfamilienhaus' && (!wf.value || parseFloat(wf.value) < 10))) {
           fieldWf.classList.add('field--error');
           valid = false;
         } else {
@@ -1390,7 +1411,7 @@
         if (art === 'grundstueck') {
           var gf = document.getElementById('grundstuecksflaeche');
           var fieldGf = document.getElementById('field-grundstueck');
-          if (!gf.value || parseFloat(gf.value) < 10) {
+          if (gsZuGross || !gf.value || parseFloat(gf.value) < 10) {
             fieldGf.classList.add('field--error');
             valid = false;
           } else {
