@@ -104,7 +104,7 @@ function bestaetigung_bauen(array $d) {
         ? 'vielen Dank für Ihre Anfrage auf romanbecker.de. Hier ist das Ergebnis Ihrer Online-Bewertung:'
         : 'vielen Dank für Ihre Anfrage auf romanbecker.de. Für diese Lage kann der Online-Rechner keinen Wert berechnen. Er deckt Köln, den Rhein-Erft-Kreis, Leverkusen und Bergisch Gladbach ab.';
     $danach = $mitWert ? [
-        'Der Wert ist eine erste Orientierung. Die genaue Lage, der Zustand und die Ausstattung können den Preis nach oben oder unten verändern. Das lässt sich online nur grob erfassen.',
+        'Der Wert ist eine erste Orientierung. Die genaue Lage, der Zustand und die Ausstattung können den Preis nach oben oder unten verändern. Das lässt sich online nur grob erfassen. Besondere Lagen, zum Beispiel am Rautenstrauchkanal in Lindenthal oder in einem Kranhaus im Rheinauhafen, sind im Ergebnis nicht erfasst. Das gilt auch für besondere Ausstattung wie einen Pool.',
         'Genauer wird es bei einer Besichtigung. Ich sehe mir Ihre Immobilie gerne an und erstelle Ihnen eine Immobilien-Wertanalyse. Das ist für Sie kostenlos und unverbindlich.',
         'Ich rufe Sie zeitnah an. Sie erreichen mich auch direkt unter 0177 515 69 69 oder mit einer Antwort auf diese E-Mail.',
         'Stimmt eine Angabe nicht? Dann antworten Sie mir kurz, und ich rechne neu.',
