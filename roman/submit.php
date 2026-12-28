@@ -36,6 +36,7 @@ if (!empty($_POST['website'] ?? '')) {
 
 require_once __DIR__ . '/smtp-config.php';
 require_once __DIR__ . '/vendor/autoload.php';
+require_once __DIR__ . '/bestaetigung.php';
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\SMTP;
@@ -275,6 +276,50 @@ if (!$mailSent) {
 }
 $leadLogError = '';
 $leadLogOk = lead_log_schreiben($leadLogPath, $leadRecord, $leadLogError);
+
+// Bestätigung an den Interessenten, nur für die Bewertung auf romanbecker.de.
+// Läuft nach Lead-Mail und Lead-Log: Scheitert sie, bleibt die Anfrage unberührt.
+if ($mailSent && bestaetigung_erlaubt($type, $site, $origin, trim($_POST['email'] ?? ''), $name_raw)
+    && !bestaetigung_limit_erreicht($leadLogPath, $email)) {
+    try {
+        $roh = function ($k) { return trim(strip_tags((string)($_POST[$k] ?? ''))); };
+        $b = bestaetigung_bauen([
+            'anrede'      => anrede_zeile($roh('vorname'), $roh('nachname')),
+            'ergebnis'    => $roh('ergebnis'),
+            'preisspanne' => $roh('preisspanne'),
+            'objektart'   => $roh('objektart'),
+            'strasse'     => $roh('immo_strasse'),
+            'plz'         => $roh('immo_plz'),
+            'ort'         => $roh('immo_ort'),
+            'wohnflaeche' => $roh('wohnflaeche'),
+            'grundstueck' => $roh('grundstuecksflaeche'),
+            'baujahr'     => $roh('baujahr'),
+            'miete_monat' => $roh('miete_ist'),
+            'miete_jahr'  => $roh('miete_ist_jahr'),
+        ]);
+        $best = new PHPMailer(true);
+        $best->isSMTP();
+        $best->Host       = SMTP_HOST;
+        $best->SMTPAuth   = true;
+        $best->Username   = SMTP_USER;
+        $best->Password   = SMTP_PASS;
+        $best->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+        $best->Port       = SMTP_PORT;
+        $best->Timeout    = 15;
+        $best->CharSet    = 'UTF-8';
+        $best->setFrom(SMTP_USER, 'Roman Becker');
+        $best->addAddress(trim($_POST['email']), $name_raw);
+        $best->addReplyTo('rb@datenschwester.de', 'Roman Becker');
+        $best->addCustomHeader('Auto-Submitted', 'auto-replied');
+        $best->isHTML(true);
+        $best->Subject = $b['betreff'];
+        $best->Body    = $b['html'];
+        $best->AltBody = $b['text'];
+        $best->send();
+    } catch (\Throwable $e) {
+        error_log('Bestaetigungsmail nicht versendet: ' . $e->getMessage());
+    }
+}
 
 if ($mailSent) {
     http_response_code(200);
