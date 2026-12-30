@@ -11,6 +11,8 @@ $allowedOrigins = [
     'https://www.leverkusen-makler.de',
     'https://makler-schael-sick.de',
     'https://www.makler-schael-sick.de',
+    'https://tippgeber.koeln',
+    'https://www.tippgeber.koeln',
 ];
 if (in_array($origin, $allowedOrigins, true)) {
     header('Access-Control-Allow-Origin: ' . $origin);
